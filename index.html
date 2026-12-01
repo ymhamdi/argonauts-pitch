@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARGONAUTS · Smart &amp; Provable Trigeneration · TSYP14</title>
+<meta name="description" content="ARGONAUTS · TSYP14 IEEE IAS Challenge. Smart and provable trigeneration: waste heat in, cold out, proof attached.">
+<meta name="theme-color" content="#F1F1EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F1F1EF'/%3E%3Cpath d='M4 20H13' stroke='%23D9631E' stroke-width='4'/%3E%3Crect x='13' y='14' width='7' height='12' fill='none' stroke='%2312355B' stroke-width='2.5'/%3E%3Cpath d='M20 20H28' stroke='%2312355B' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div id="viewport"><div id="stage">
+
+<!-- ═════════════ 01 · ARGONAUTS ═════════════ -->
+<section class="slide s01" id="s1" data-title="ARGONAUTS">
+  <div class="lbl abs rv" style="left:106px;top:64px;--d:.05">TSYP14 · IEEE IAS CHALLENGE · PHASE 2</div>
+  <div class="lbl abs rv" style="right:106px;top:64px;--d:.1">INSAT · TUNIS</div>
+  <h1 class="cover-title" aria-label="ARGONAUTS"><span style="--i:0">A</span><span style="--i:1">R</span><span style="--i:2">G</span><span style="--i:3">O</span><span style="--i:4">N</span><span style="--i:5">A</span><span style="--i:6">U</span><span style="--i:7">T</span><span style="--i:8">S</span></h1>
+  <div class="cover-names rv" style="--d:.9">Mayssam Hergli · Youssef El Mhamdi · Ons Sassi · Mohamed Amin Haffouz</div>
+  <svg class="abs fade" style="left:460px;top:630px;--d:1.1" width="1000" height="70" viewBox="0 0 1000 70" fill="none" aria-hidden="true">
+    <line x1="4" y1="35" x2="440" y2="35" stroke="#D9631E" stroke-width="9" stroke-linecap="round"/>
+    <line x1="4" y1="35" x2="440" y2="35" stroke="#F1F1EF" stroke-width="3" class="flow"/>
+    <rect x="440" y="7" width="86" height="56" stroke="#12355B" stroke-width="3"/>
+    <g class="spin"><g stroke="#12355B" stroke-width="3" stroke-linecap="round"><path d="M483 35V20"/><path d="M483 35H498"/><path d="M483 35V50"/><path d="M483 35H468"/></g></g>
+    <line x1="526" y1="35" x2="900" y2="35" stroke="#12355B" stroke-width="9"/>
+    <line x1="526" y1="35" x2="900" y2="35" stroke="#F1F1EF" stroke-width="3" class="flow"/>
+    <circle cx="950" cy="35" r="27" stroke="#12355B" stroke-width="3"/>
+    <path d="M937 36l9 9l17-19" stroke="#12355B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="draw" pathLength="1" style="--d:1.7"/>
+  </svg>
+  <p class="cover-tag rv" style="--d:1.2">SMART &amp; PROVABLE TRIGENERATION: WASTE HEAT IN, COLD OUT, PROOF ATTACHED</p>
+  <div class="cover-trophy rv" style="--d:1.45"><span>1st place, Makeathon Africa by CETIME 2026</span></div>
+</section>
+
+<!-- ═════════════ 02 · FACTORIES PAY FOR HEAT TWICE ═════════════ -->
+<section class="slide s02" id="s2" data-title="FACTORIES PAY FOR HEAT TWICE">
+  <h2 class="t rv">FACTORIES PAY FOR HEAT TWICE</h2>
+
+  <svg class="ico fade" style="left:106px;--d:.5" width="120" height="120" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <g stroke="#12355B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M6 112H114"/><path d="M12 112V72l22-12v12l22-12v12l22-12v52"/><path d="M84 112V44h16v68"/></g>
+    <g stroke="#D9631E" stroke-width="3" stroke-linecap="round"><path class="hw" style="--k:0" d="M86 34c-4-4 4-8 0-12s4-8 0-12"/><path class="hw" style="--k:1" d="M93 34c-4-4 4-8 0-12s4-8 0-12"/><path class="hw" style="--k:2" d="M100 34c-4-4 4-8 0-12s4-8 0-12"/></g>
+  </svg>
+  <svg class="ico fade" style="left:533px;--d:.6" width="120" height="120" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <path class="bolt" d="M34 24L16 62h16l-8 32 26-42H34l10-28z" stroke="#12355B" stroke-width="3" stroke-linejoin="round"/>
+    <g stroke="#12355B" stroke-width="3" stroke-linecap="round"><path d="M54 60h12"/><path d="M62 55l5 5-5 5"/></g>
+    <g class="snow" stroke="#12355B" stroke-width="3" stroke-linecap="round"><path d="M94 36v48"/><path d="M73.2 48l41.6 24"/><path d="M73.2 72l41.6-24"/><path d="M88 40l6 6 6-6"/><path d="M88 80l6-6 6 6"/><path d="M75 57l8-2-2-8"/><path d="M113 63l-8 2 2 8"/><path d="M75 63l8 2-2 8"/><path d="M113 57l-8-2 2-8"/></g>
+  </svg>
+  <svg class="ico fade" style="left:960px;--d:.7" width="120" height="120" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <g stroke="#12355B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M24 10h48l18 18v84H24z"/><path d="M72 10v18h18"/>
+    <path class="wl" style="--k:0" pathLength="1" d="M36 46h40"/><path class="wl" style="--k:1" pathLength="1" d="M36 60h32"/><path class="wl" style="--k:2" pathLength="1" d="M36 74h40"/>
+    <path d="M38 92q6-6 12 0t12 0"/><path d="M38 100q6-6 12 0t12 0"/></g>
+  </svg>
+  <svg class="ico fade" style="left:1387px;--d:.8" width="120" height="120" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+    <g class="mag"><circle cx="52" cy="52" r="30" stroke="#12355B" stroke-width="3"/><path d="M74 74l26 26" stroke="#12355B" stroke-width="7" stroke-linecap="round"/>
+    <text x="52" y="64" text-anchor="middle" style="font:700 34px var(--mono);fill:#D9631E">?</text></g>
+  </svg>
+
+  <div class="hr grow-x" style="left:106px;top:430px;width:1708px;--d:.3"></div>
+  <div class="dot pop" style="left:118px;--d:.55;--k:0"></div>
+  <div class="dot pop" style="left:545px;--d:.65;--k:1"></div>
+  <div class="dot pop" style="left:972px;--d:.75;--k:2"></div>
+  <div class="dot o pop" style="left:1399px;--d:.85;--k:3"></div>
+  <div class="runner"></div>
+
+  <div class="stage rv" style="left:106px;--d:.6"><div class="lbl">Ø1 HEAT DUMPED</div><div class="body">20–50&nbsp;% of industrial energy is lost as waste heat</div></div>
+  <div class="stage rv" style="left:533px;--d:.7"><div class="lbl">Ø2 COLD BOUGHT</div><div class="body">~20&nbsp;% of the world's electricity is used for cooling</div></div>
+  <div class="stage rv" style="left:960px;--d:.8"><div class="lbl">Ø3 SAVINGS CLAIMED</div><div class="body">Savings are computed, not metered</div></div>
+  <div class="stage rv" style="left:1387px;--d:.9"><div class="lbl orange">Ø4 NOBODY CAN VERIFY</div><div class="lbl orange" style="font-weight:400;margin-top:10px">» carbon reports, EU CBAM</div></div>
+
+  <div class="hr grow-x" style="left:106px;top:748px;width:1708px;--d:1.1"></div>
+  <p class="claim rv" style="left:106px;width:780px;margin:0;--d:1.25">In Tunisia, ~400 large plants use ~70&nbsp;% of industrial energy.</p>
+  <p class="claim rv" style="left:960px;width:854px;margin:0;--d:1.4">Exporters to the EU now have to prove their emissions data.</p>
+  <div class="src fade" style="--d:1.5">U.S. DOE · IIR 38th Informatory Note (2019) · EVO IPMVP · ANME via La Presse (11 Aug 2026)</div>
+</section>
+
+<!-- ═════════════ 03 · TURN WASTE HEAT INTO COLD ═════════════ -->
+<section class="slide s03" id="s3" data-title="TURN WASTE HEAT INTO COLD">
+  <h2 class="t rv">TURN WASTE HEAT INTO COLD</h2>
+  <svg class="abs" style="left:106px;top:290px" width="1708" height="400" viewBox="0 0 1708 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- plant A -->
+    <g class="rv" style="--d:.2">
+      <rect x="2" y="110" width="276" height="190" stroke="#12355B" stroke-width="3"/>
+      <g transform="translate(80 120)" stroke="#12355B" stroke-width="3"><path d="M4 112H116"/><path d="M10 112V76l22-12v12l22-12v12l22-12v52"/><path d="M84 112V50h14v62"/></g>
+      <g stroke="#D9631E" stroke-width="3" transform="translate(80 120)"><path class="hw" style="--k:0" d="M85 42c-4-4 4-8 0-12s4-8 0-12"/><path class="hw" style="--k:1" d="M91 42c-4-4 4-8 0-12s4-8 0-12"/><path class="hw" style="--k:2" d="M97 42c-4-4 4-8 0-12s4-8 0-12"/></g>
+      <text x="140" y="284" text-anchor="middle" class="svg-lbl" stroke="none">PLANT A</text>
+    </g>
+    <!-- hot pipe -->
+    <g class="fade" style="--d:.5">
+      <line x1="278" y1="205" x2="770" y2="205" stroke="#D9631E" stroke-width="20"/>
+      <line x1="278" y1="205" x2="770" y2="205" stroke="#F1F1EF" stroke-width="4" class="flow"/>
+      <text x="524" y="140" text-anchor="middle" class="svg-body" style="fill:#D9631E" stroke="none">hot water 75–90&#160;°C</text>
+      <g transform="translate(400 205)"><circle r="40" fill="#F1F1EF" stroke="#12355B" stroke-width="3"/><g stroke="#12355B" stroke-width="2"><path d="M-28 0h6"/><path d="M28 0h-6"/><path d="M0 -28v6"/><path d="M-20 -20l4 4"/><path d="M20 -20l-4 4"/></g><line class="needle" x1="0" y1="-27" x2="0" y2="0" stroke="#12355B" stroke-width="3.5"/><circle r="5" fill="#12355B"/></g>
+      <g transform="translate(648 205)"><circle r="40" fill="#F1F1EF" stroke="#12355B" stroke-width="3"/><g stroke="#12355B" stroke-width="2"><path d="M-28 0h6"/><path d="M28 0h-6"/><path d="M0 -28v6"/><path d="M-20 -20l4 4"/><path d="M20 -20l-4 4"/></g><line class="needle" x1="0" y1="-27" x2="0" y2="0" stroke="#12355B" stroke-width="3.5"/><circle r="5" fill="#12355B"/></g>
+      <path d="M400 262v14h248v-14" stroke="#12355B" stroke-width="2"/>
+      <text x="524" y="310" text-anchor="middle" class="svg-cap" stroke="none">same heat, measured twice</text>
+    </g>
+    <!-- chiller -->
+    <g class="rv" style="--d:.7">
+      <rect x="770" y="95" width="360" height="220" stroke="#12355B" stroke-width="3"/>
+      <circle cx="950" cy="182" r="54" stroke="#12355B" stroke-width="3"/>
+      <g class="spin" stroke="#12355B" stroke-width="3"><path d="M950 182c-6-14-6-28 0-38c8 8 8 24 0 38z"/><path d="M950 182c14-6 28-6 38 0c-8 8-24 8-38 0z"/><path d="M950 182c6 14 6 28 0 38c-8-8-8-24 0-38z"/><path d="M950 182c-14 6-28 6-38 0c8-8 24-8 38 0z"/></g>
+      <text x="950" y="290" text-anchor="middle" class="svg-lbl" stroke="none">ABSORPTION CHILLER</text>
+    </g>
+    <!-- cold pipe -->
+    <g class="fade" style="--d:.9">
+      <line x1="1130" y1="205" x2="1430" y2="205" stroke="#12355B" stroke-width="20"/>
+      <line x1="1130" y1="205" x2="1430" y2="205" stroke="#F1F1EF" stroke-width="4" class="flow"/>
+      <text x="1280" y="160" text-anchor="middle" class="svg-body" stroke="none">cold</text>
+    </g>
+    <!-- plant B -->
+    <g class="rv" style="--d:1.0">
+      <rect x="1430" y="110" width="276" height="190" stroke="#12355B" stroke-width="3"/>
+      <g transform="translate(1494 120)" stroke="#12355B" stroke-width="3"><path d="M4 112H116"/><path d="M10 112V76l22-12v12l22-12v12l22-12v52"/><path d="M84 112V50h14v62"/></g>
+      <g class="snow" stroke="#12355B" stroke-width="2.5"><path d="M1610 140v36"/><path d="M1594.4 149l31.2 18"/><path d="M1594.4 167l31.2-18"/></g>
+      <text x="1568" y="284" text-anchor="middle" class="svg-lbl" stroke="none">PLANT B</text>
+    </g>
+  </svg>
+
+  <div class="hr grow-x" style="left:106px;top:770px;width:1708px;--d:1.1"></div>
+  <div class="abs rv" style="left:106px;top:808px;width:540px;--d:1.2"><div class="num">75–90&nbsp;°C</div><div class="cap">drive heat the chiller needs</div></div>
+  <div class="abs rv" style="left:692px;top:808px;width:540px;--d:1.3"><div class="num" data-to="0.7" data-dec="1" data-pre="~" data-delay="1.3">~0.7</div><div class="cap">kWh of cold per kWh of waste heat (COP)</div></div>
+  <div class="abs rv" style="left:1278px;top:808px;width:536px;--d:1.4"><div class="num">0</div><div class="cap">extra fuel burned to make that cold</div></div>
+</section>
+
+<!-- ═════════════ 04 · HOW IT FITS TOGETHER ═════════════ -->
+<section class="slide s04" id="s4" data-title="HOW IT FITS TOGETHER">
+  <h2 class="t rv">HOW IT FITS TOGETHER</h2>
+  <p class="lead rv" style="--d:.1">Two real edge nodes on this table, the plant physics in a digital twin, a Peltier standing in for the chiller, all on one bus with one signed message format.</p>
+  <div class="abs" style="left:106px;top:318px;width:1708px;height:620px">
+    <div class="nb rv" style="top:0;--d:.2">HEAT LOOP (PLANT A)</div>
+    <div class="nb rv" style="top:110px;--d:.26">COLD LOOP (PLANT B)</div>
+    <div class="nb rv" style="top:220px;--d:.32">EDGE NODES ×2 (STM32 + ESP32)</div>
+    <div class="nb nb-grey rv" style="top:330px;--d:.38">DASHBOARD</div>
+    <div class="nb nb-grey rv" style="top:440px;--d:.44">HEDERA (PUBLIC LEDGER)</div>
+    <div class="bus grow-y" style="--d:.35"></div>
+    <div class="bus-lbl lbl fade" style="--d:.7">NATS bus · TLS</div>
+    <svg class="abs fade" style="left:0;top:0;overflow:visible;--d:.6" width="1708" height="620" viewBox="0 0 1708 620" fill="none">
+      <defs>
+        <marker id="ah4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#12355B"/></marker>
+        <marker id="ah4g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9A9A9A"/></marker>
+      </defs>
+      <g stroke="#12355B" stroke-width="2.5"><line x1="386" y1="41" x2="464" y2="41" marker-start="url(#ah4)" marker-end="url(#ah4)"/><line x1="386" y1="151" x2="464" y2="151" marker-start="url(#ah4)" marker-end="url(#ah4)"/><line x1="386" y1="261" x2="464" y2="261" marker-start="url(#ah4)" marker-end="url(#ah4)"/><line x1="510" y1="270" x2="594" y2="270" marker-start="url(#ah4)" marker-end="url(#ah4)"/></g>
+      <g stroke="#9A9A9A" stroke-width="2.5"><line x1="386" y1="371" x2="464" y2="371" marker-start="url(#ah4g)" marker-end="url(#ah4g)"/><line x1="386" y1="481" x2="464" y2="481" marker-start="url(#ah4g)" marker-end="url(#ah4g)"/></g>
+    </svg>
+    <div class="core rv" style="--d:.5">
+      <div class="lbl core-h">ARGONAUTS CORE</div>
+      <div class="step" data-k="0"><span class="lbl">1&#160;&#160;MEASURE</span><span class="body">Each side meters the same heat, every second</span></div>
+      <div class="step" data-k="1"><span class="lbl">2&#160;&#160;SIGN</span><span class="body">The ESP32 signs every reading (Ed25519 + sequence number)</span></div>
+      <div class="step" data-k="2"><span class="lbl">3&#160;&#160;VERIFY</span><span class="body">The gateway rejects forged, altered or replayed packets</span></div>
+      <div class="step" data-k="3"><span class="lbl">4&#160;&#160;OPTIMIZE</span><span class="body">An MPC planner decides every 5 minutes, a digital twin watches for drift</span></div>
+      <div class="step" data-k="4"><span class="lbl">5&#160;&#160;PROVE</span><span class="body">Each period's fingerprint is anchored on Hedera</span></div>
+      <div class="core-safe"><span class="lbl">SAFETY NEVER WAITS FOR THE NETWORK:</span> the STM32 protects the plant on its own</div>
+    </div>
+    <svg class="abs pk-layer" style="left:0;top:0" width="1708" height="620" viewBox="0 0 1708 620"></svg>
+  </div>
+  <div class="hint abs" style="right:106px;bottom:40px">click a step to hold it</div>
+</section>
+
+<!-- ═════════════ 05 · SIGN AT THE SOURCE, PROVE IN PUBLIC ═════════════ -->
+<section class="slide s05" id="s5" data-title="SIGN AT THE SOURCE, PROVE IN PUBLIC">
+  <h2 class="t rv">SIGN AT THE SOURCE, PROVE IN PUBLIC</h2>
+  <div class="abs" style="left:106px;top:270px;width:1708px;height:470px">
+    <div class="cnode rv" style="left:0;--d:.15"><div class="lbl">READING</div><div class="cbody">the ESP32 signs it at the sensor</div></div>
+    <div class="cnode rv" style="left:470px;--d:.25"><div class="lbl">GATEWAY</div><div class="cbody">checks the signature, the sequence and the time</div></div>
+    <div class="cnode rv" style="left:940px;--d:.35"><div class="lbl">MERKLE ROOT</div><div class="cbody">one fingerprint per period</div></div>
+    <div class="cnode rv" style="left:1408px;--d:.45"><div class="lbl">HEDERA</div><div class="cbody">anyone can check it, forever</div></div>
+    <svg class="abs fade" style="left:0;top:0;overflow:visible;--d:.3" width="1708" height="470" viewBox="0 0 1708 470" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <defs>
+        <marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12355B"/></marker>
+        <marker id="ah5o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#D9631E"/></marker>
+      </defs>
+      <g stroke="#12355B" stroke-width="2.5"><rect x="1.5" y="120" width="297" height="120"/><rect x="471.5" y="120" width="297" height="120"/><rect x="941.5" y="120" width="297" height="120"/><rect x="1409.5" y="120" width="297" height="120"/></g>
+      <g stroke="#12355B" stroke-width="2.5"><line x1="306" y1="180" x2="462" y2="180" marker-end="url(#ah5)"/><line x1="776" y1="180" x2="932" y2="180" marker-end="url(#ah5)"/><line x1="1246" y1="180" x2="1400" y2="180" marker-end="url(#ah5)"/></g>
+      <line x1="620" y1="246" x2="620" y2="320" stroke="#D9631E" stroke-width="2.5" stroke-dasharray="6 7" marker-end="url(#ah5o)"/>
+      <!-- reading: thermometer + ESP32 chip -->
+      <g stroke="#12355B" stroke-width="3"><path d="M58 146v44a13 13 0 1 0 12 0v-44a6 6 0 0 0-12 0z"/><path d="M64 160v36"/>
+      <rect x="138" y="158" width="44" height="44"/><path d="M130 168h8M130 180h8M130 192h8M182 168h8M182 180h8M182 192h8M150 150v8M170 150v8M150 202v8M170 202v8"/></g>
+      <!-- gateway shield -->
+      <path class="shield" d="M620 144l30 11v27c0 19-13 30-30 36c-17-6-30-17-30-36v-27z" stroke="#12355B" stroke-width="3"/>
+      <path class="gw-ok" d="M606 181l10 10l18-20" stroke="#12355B" stroke-width="4"/>
+      <path class="gw-no" d="M608 168l24 24M632 168l-24 24" stroke="#D9631E" stroke-width="4"/>
+      <!-- merkle skeleton -->
+      <g class="mk">
+        <line class="tl l1" x1="962" y1="212" x2="980" y2="196"/><line class="tl l1" x1="998" y1="212" x2="980" y2="196"/>
+        <line class="tl l1" x1="1034" y1="212" x2="1052" y2="196"/><line class="tl l1" x1="1070" y1="212" x2="1052" y2="196"/>
+        <line class="tl l1" x1="1106" y1="212" x2="1124" y2="196"/><line class="tl l1" x1="1142" y1="212" x2="1124" y2="196"/>
+        <line class="tl l1" x1="1178" y1="212" x2="1196" y2="196"/><line class="tl l1" x1="1214" y1="212" x2="1196" y2="196"/>
+        <line class="tl l2" x1="980" y1="184" x2="1016" y2="169"/><line class="tl l2" x1="1052" y1="184" x2="1016" y2="169"/>
+        <line class="tl l2" x1="1124" y1="184" x2="1160" y2="169"/><line class="tl l2" x1="1196" y1="184" x2="1160" y2="169"/>
+        <line class="tl l3" x1="1016" y1="155" x2="1088" y2="143"/><line class="tl l3" x1="1160" y1="155" x2="1088" y2="143"/>
+        <circle class="tn l1" cx="980" cy="190" r="6"/><circle class="tn l1" cx="1052" cy="190" r="6"/><circle class="tn l1" cx="1124" cy="190" r="6"/><circle class="tn l1" cx="1196" cy="190" r="6"/>
+        <circle class="tn l2" cx="1016" cy="162" r="7"/><circle class="tn l2" cx="1160" cy="162" r="7"/>
+        <rect class="tn l3" x="1079" y="125" width="18" height="18" transform="rotate(45 1088 134)"/>
+        <rect class="leaf" x="954" y="212" width="16" height="16"/><rect class="leaf" x="990" y="212" width="16" height="16"/><rect class="leaf" x="1026" y="212" width="16" height="16"/><rect class="leaf" x="1062" y="212" width="16" height="16"/>
+        <rect class="leaf" x="1098" y="212" width="16" height="16"/><rect class="leaf" x="1134" y="212" width="16" height="16"/><rect class="leaf" x="1170" y="212" width="16" height="16"/><rect class="leaf" x="1206" y="212" width="16" height="16"/>
+      </g>
+      <clipPath id="ledclip5"><rect x="1414" y="124" width="290" height="112"/></clipPath>
+      <g clip-path="url(#ledclip5)"><g class="chain"></g></g>
+    </svg>
+    <div class="rej rv" style="--d:.7">
+      <div class="lbl orange">REJECTED</div>
+      <div class="rej-row"><button data-atk="forged" type="button">✕ forged</button><button data-atk="altered" type="button">✕ altered</button><button data-atk="replayed" type="button">✕ replayed</button></div>
+    </div>
+    <div class="hint abs" style="left:862px;top:400px">click to send an attack</div>
+    <svg class="abs ch-layer" style="left:0;top:0" width="1708" height="470" viewBox="0 0 1708 470"></svg>
+  </div>
+  <div class="hr grow-x" style="left:106px;top:806px;width:1708px;--d:.8"></div>
+  <div class="abs rv" style="left:106px;top:846px;width:540px;--d:.9"><div class="num"><span id="fake0">0</span></div><div class="cap">fake kWh accepted</div></div>
+  <div class="abs rv" style="left:692px;top:846px;width:540px;--d:1.0"><div class="num">1</div><div class="cap">public fingerprint per period</div></div>
+  <a class="abs topic rv" style="left:1278px;top:846px;width:536px;--d:1.1" href="https://hashscan.io/testnet/topic/0.0.11444106" target="_blank" rel="noopener"><div class="num">0.0.11444106</div><div class="cap">our Hedera topic (testnet)</div></a>
+</section>
+
+<!-- ═════════════ 06 · PLAN AHEAD, CATCH THE DRIFT, FAIL SAFE ═════════════ -->
+<section class="slide s06" id="s6" data-title="PLAN AHEAD, CATCH THE DRIFT, FAIL SAFE">
+  <h2 class="t rv">PLAN AHEAD, CATCH THE DRIFT, FAIL SAFE</h2>
+  <div class="vr grow-y" style="left:667px;top:250px;height:700px;--d:.3"></div>
+  <div class="vr grow-y" style="left:1253px;top:250px;height:700px;--d:.35"></div>
+
+  <div class="col rv" style="left:106px;--d:.2"><div class="lbl">Ø1 · PLAN</div><p class="body">An MPC planner re-decides every 5 minutes over a 3-hour horizon, and never crosses 55&nbsp;°C.</p></div>
+  <svg class="abs chart plan fade" style="left:106px;top:448px;--d:.5" width="536" height="270" viewBox="0 0 536 270" fill="none"></svg>
+  <div class="abs rv" style="left:106px;top:790px;--d:.7"><div class="num" data-to="300" data-suf="&#160;s" data-delay=".7">300&nbsp;s</div><div class="cap">re-plan period</div></div>
+
+  <div class="col rv" style="left:692px;--d:.3"><div class="lbl">Ø2 · WATCH</div><p class="body">A digital twin compares what we measure with what physics expects, and alarms when the gap keeps growing.</p></div>
+  <svg class="abs chart watch fade" style="left:692px;top:448px;--d:.6" width="536" height="270" viewBox="0 0 536 270" fill="none"></svg>
+  <div class="abs rv" style="left:692px;top:790px;--d:.8"><div class="num" data-to="715" data-suf="&#160;s" data-delay=".8">715&nbsp;s</div><div class="cap">to catch a 0.5&nbsp;°C sensor drift</div></div>
+
+  <div class="col rv" style="left:1278px;--d:.4"><div class="lbl">Ø3 · FAIL SAFE</div></div>
+  <div class="ladder rv" style="--d:.55">
+    <div class="rung" style="--k:0"><b>1</b><span>Planner: hard 55&nbsp;°C limit</span></div>
+    <div class="rung" style="--k:1"><b>2</b><span>No setpoint for 60&nbsp;s: node runs alone</span></div>
+    <div class="rung" style="--k:2"><b>3</b><span>STM32: 59&nbsp;°C clamp, leak → SAFE</span></div>
+    <div class="rung o" style="--k:3"><b>4</b><span>Hardware thermostat cuts at 60&nbsp;°C</span></div>
+  </div>
+</section>
+
+<!-- ═════════════ 07 · WHAT WE MEASURED ═════════════ -->
+<section class="slide s07" id="s7" data-title="WHAT WE MEASURED">
+  <h2 class="t rv">WHAT WE MEASURED</h2>
+  <div class="abs rv" style="left:100px;top:246px;--d:.2"><div class="num" style="font-size:220px;letter-spacing:-.04em" data-to="23" data-pre="–" data-suf="&#160;%" data-delay=".3" data-dur="1.6">–23&nbsp;%</div></div>
+  <div class="abs cap rv" style="left:106px;top:486px;width:700px;font-size:17px;--d:.4">HEAT INPUT FOR THE SAME COOLING (24 H SIMULATION)</div>
+
+  <div class="abs body rv grey" style="left:900px;top:262px;--d:.3">Rule-based control: <span data-to="5184" data-sep="1" data-delay=".5" data-dur="1.4">5,184</span> Wh</div>
+  <div class="bar grow-x" style="left:900px;top:306px;width:914px;background:#9A9A9A;--d:.5"></div>
+  <div class="abs body rv" style="left:900px;top:412px;--d:.45">ARGONAUTS: <span data-to="3999" data-sep="1" data-delay=".7" data-dur="1.4">3,999</span> Wh</div>
+  <div class="bar grow-x" style="left:900px;top:456px;width:705px;background:#12355B;--d:.7"></div>
+  <div class="bar fade" style="left:1605px;top:456px;width:209px;border:2.5px dashed #12355B;--d:1.7"></div>
+
+  <div class="hr grow-x" style="left:106px;top:604px;width:1708px;--d:1.0"></div>
+  <div class="abs rv" style="left:106px;top:640px;--d:1.1"><div class="num" style="font-size:64px" data-to="100" data-suf="&#160;%" data-delay="1.1">100&nbsp;%</div><div class="cap">time both tanks stayed in band</div></div>
+  <div class="abs rv" style="left:692px;top:640px;--d:1.2"><div class="num" style="font-size:64px">0</div><div class="cap">false alarms in 6 h</div></div>
+  <div class="abs rv" style="left:1278px;top:640px;--d:1.3"><div class="num" style="font-size:64px" data-to="436" data-delay="1.3">436</div><div class="cap">automated tests passing</div></div>
+  <p class="abs body rv" style="left:106px;top:826px;width:1708px;margin:0;padding:26px 34px;border:2px dashed #12355B;font-size:25px;--d:1.5">This is a 24-hour simulation, not a plant. Savings are computed, which is exactly why we sign them. The pilot replaces simulated savings with measured ones.</p>
+</section>
+
+<!-- ═════════════ 08 · LIVE: CAUSE A LEAK ═════════════ -->
+<section class="slide s08" id="s8" data-title="LIVE: CAUSE A LEAK" data-state="normal">
+  <div class="live rv"><span class="ldot"></span>LIVE</div>
+  <h2 class="ask rv" style="--d:.1">Would one of you help us cause a leak?</h2>
+  <p class="abs touch rv" style="--d:.25">Touch the sensor with a wet finger. No cloud. No button.</p>
+  <div class="lights rv" style="--d:.4">
+    <div class="light l1"><i></i><span>NORMAL</span></div>
+    <div class="light l2"><i></i><span>LEAK → SAFE</span></div>
+    <div class="light l3"><i></i><span>BACK TO NORMAL</span></div>
+  </div>
+  <svg class="abs rig fade" style="left:1000px;top:104px;--d:.3" width="814" height="880" viewBox="0 0 814 880" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs><clipPath id="padclip8"><rect x="157" y="40" width="500" height="290" rx="20"/></clipPath></defs>
+    <g class="pad" role="button" tabindex="0" aria-label="Leak sensor: click to wet it, click again to dry it">
+      <rect x="157" y="40" width="500" height="290" rx="20" fill="#FFFFFF" stroke="#12355B" stroke-width="3"/>
+      <g clip-path="url(#padclip8)">
+        <ellipse class="blob" cx="407" cy="190" rx="170" ry="105" fill="#C3D0DF"/>
+        <g class="comb" stroke="#12355B" stroke-width="5"></g>
+        <rect class="towel" x="97" y="30" width="110" height="320" fill="#9A9A9A"/>
+      </g>
+    </g>
+    <path class="drop" d="M407 110c-15 23-24 36-24 48a24 24 0 0 0 48 0c0-12-9-25-24-48z" fill="#C3D0DF" stroke="#12355B" stroke-width="3"/>
+    <path d="M407 330v100" stroke="#12355B" stroke-width="3"/>
+    <rect class="chip" x="317" y="430" width="180" height="110" fill="#F1F1EF" stroke="#12355B" stroke-width="3"/>
+    <path d="M305 452h12M305 474h12M305 496h12M305 518h12M497 452h12M497 474h12M497 496h12M497 518h12" stroke="#12355B" stroke-width="3"/>
+    <text x="407" y="492" text-anchor="middle" class="svg-lbl" style="font-size:22px">STM32</text>
+    <path d="M362 540v60H197v28" stroke="#12355B" stroke-width="3"/>
+    <path d="M452 540v60h165v28" stroke="#12355B" stroke-width="3"/>
+    <circle class="mach" cx="197" cy="700" r="70" stroke="#12355B" stroke-width="3"/>
+    <g class="rotor"><g class="mach" stroke="#12355B" stroke-width="4"><path d="M197 700c0-24 12-38 30-40"/><path d="M197 700c21 12 27 29 17 45"/><path d="M197 700c-21 12-39 9-47-5"/></g><circle class="mach" cx="197" cy="700" r="8" stroke="#12355B" stroke-width="4"/></g>
+    <text x="197" y="810" text-anchor="middle" class="svg-lbl">PUMP</text>
+    <rect class="mach" x="537" y="630" width="160" height="140" stroke="#12355B" stroke-width="3"/>
+    <circle class="mach" cx="617" cy="700" r="48" stroke="#12355B" stroke-width="2"/>
+    <g class="rotor slow"><g class="mach" stroke="#12355B" stroke-width="3"><path d="M617 700c-5-12-5-24 0-34c7 7 7 22 0 34z"/><path d="M617 700c12-5 24-5 34 0c-7 7-22 7-34 0z"/><path d="M617 700c5 12 5 24 0 34c-7-7-7-22 0-34z"/><path d="M617 700c-12 5-24 5-34 0c7-7 22-7 34 0z"/></g></g>
+    <text x="617" y="810" text-anchor="middle" class="svg-lbl">CHILLER</text>
+    <g stroke="#9A9A9A" stroke-width="3"><path d="M640 470h66a20 20 0 0 0 0-40a28 28 0 0 0-54-6a18 18 0 0 0-12 46z"/><path d="M630 492l90-84"/></g>
+    <g class="sig"></g>
+  </svg>
+  <div class="hint abs" style="right:106px;bottom:40px">click the sensor (or press L) · A: backup animation</div>
+</section>
+
+<!-- ═════════════ 09 · WHY A PLANT MANAGER WOULD CARE ═════════════ -->
+<section class="slide s09" id="s9" data-title="WHY A PLANT MANAGER WOULD CARE">
+  <h2 class="t rv">WHY A PLANT MANAGER WOULD CARE</h2>
+  <div class="vr grow-y" style="left:667px;top:250px;height:720px;--d:.3"></div>
+  <div class="vr grow-y" style="left:1253px;top:250px;height:720px;--d:.35"></div>
+
+  <svg class="abs fade" style="left:106px;top:256px;--d:.4" width="255" height="140" viewBox="0 0 200 110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#D9631E" stroke-width="3.5"><path class="hw" style="--k:0" d="M20 92c-6-6 6-12 0-18s6-12 0-18s6-12 0-18"/><path class="hw" style="--k:1" d="M36 92c-6-6 6-12 0-18s6-12 0-18s6-12 0-18"/><path class="hw" style="--k:2" d="M52 92c-6-6 6-12 0-18s6-12 0-18s6-12 0-18"/></g>
+    <g stroke="#12355B" stroke-width="3"><path d="M74 55h34" class="flow slow"/><path d="M102 48l8 7-8 7"/></g>
+    <g class="snow" stroke="#12355B" stroke-width="3.5"><path d="M154 22v66"/><path d="M125.4 38.5l57.2 33"/><path d="M125.4 71.5l57.2-33"/><path d="M146 28l8 8 8-8"/><path d="M146 82l8-8 8 8"/></g>
+  </svg>
+  <svg class="abs fade" style="left:692px;top:256px;--d:.5" width="255" height="140" viewBox="0 0 200 110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#12355B" stroke-width="3"><path d="M10 6h60l18 18v80H10z"/><path d="M70 6v18h18"/><path d="M24 44h46M24 58h38M24 72h46"/></g>
+    <circle cx="140" cy="62" r="36" stroke="#12355B" stroke-width="3"/>
+    <circle cx="140" cy="62" r="28" stroke="#12355B" stroke-width="1.5" stroke-dasharray="3 4" class="spin"/>
+    <path d="M124 63l11 11l21-23" stroke="#12355B" stroke-width="4.5" class="wl" pathLength="1"/>
+  </svg>
+  <svg class="abs fade" style="left:1278px;top:256px;--d:.6" width="255" height="140" viewBox="0 0 200 110" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 6l40 14v34c0 26-18 42-40 50c-22-8-40-24-40-50v-34z" stroke="#12355B" stroke-width="3.5"/>
+    <path d="M34 56l12 12l22-24" stroke="#12355B" stroke-width="4.5" class="wl" pathLength="1"/>
+    <g stroke="#9A9A9A" stroke-width="3.5"><path d="M118 52a48 48 0 0 1 64 0"/><path d="M128 64a32 32 0 0 1 44 0"/><path d="M139 76a16 16 0 0 1 22 0"/><circle cx="150" cy="88" r="3" fill="#9A9A9A"/><path d="M122 96l58-64"/></g>
+  </svg>
+
+  <div class="col rv" style="left:106px;top:436px;--d:.45"><div class="lbl">Ø1 · MONEY</div><p class="body" style="font-size:31px;line-height:1.3">Waste heat becomes the cold you were paying for.</p></div>
+  <div class="col rv" style="left:692px;top:436px;--d:.55"><div class="lbl">Ø2 · PROOF</div><p class="body" style="font-size:31px;line-height:1.3">Savings an auditor, a fund or an EU buyer can check themselves.</p></div>
+  <div class="col rv" style="left:1278px;top:436px;--d:.65"><div class="lbl">Ø3 · SAFETY</div><p class="body" style="font-size:31px;line-height:1.3">The plant protects itself even with the network down.</p></div>
+
+  <div class="hr grow-x" style="left:106px;top:700px;width:1708px;--d:.8"></div>
+  <div class="abs rv" style="left:106px;top:742px;width:536px;--d:.9"><div class="num" data-to="23" data-pre="–" data-suf="&#160;%" data-delay=".9">–23&nbsp;%</div><div class="cap">heat input (simulated)</div></div>
+  <div class="abs rv" style="left:692px;top:742px;width:536px;--d:1.0"><div class="num"><span style="font-size:34px;font-weight:500;letter-spacing:0;margin-right:10px">up to</span><span data-to="60" data-suf="&#160;%" data-delay="1.0">60&nbsp;%</span></div><div class="cap">of self-financing covered by the Energy Transition Fund</div></div>
+  <div class="abs rv" style="left:1278px;top:742px;width:536px;--d:1.1"><div class="num">0</div><div class="cap">network needed to stop</div></div>
+</section>
+
+<!-- ═════════════ 10 · 400 PLANTS, 70 % OF THE ENERGY ═════════════ -->
+<section class="slide s10" id="s10" data-title="400 PLANTS, 70 % OF THE ENERGY">
+  <h2 class="t rv">400 PLANTS, 70&nbsp;% OF THE ENERGY</h2>
+  <canvas class="abs fade dots" style="left:106px;top:232px;width:800px;height:400px;--d:.2" width="1600" height="800" aria-label="5,000 squares: about 400 highlighted, 10 marked as first targets"></canvas>
+  <div class="band rv" style="top:232px;--d:.3"><div class="n">~5,000</div><div class="body">industrial companies in Tunisia</div></div>
+  <div class="band rv" style="top:366px;--d:.4"><div class="n"><i>›</i>~400</div><div class="body">large consumers (over 800 toe/yr), ~70&nbsp;% of industrial energy, audited by law</div></div>
+  <div class="band rv" style="top:500px;--d:.5"><div class="n"><i>›</i>10</div><div class="body">sites with heat to spare and cold to buy (our first target, to validate)</div></div>
+
+  <div class="hr grow-x" style="left:106px;top:672px;width:1708px;--d:.7"></div>
+  <div class="abs rv" style="left:106px;top:700px;width:340px;--d:.8"><div class="lbl">Ø1 · START</div><p class="body" style="font-size:21px;margin:12px 0 0">Plants in the CETIME / ANME network with waste heat and a cooling need</p></div>
+  <div class="abs rv" style="left:490px;top:700px;width:340px;--d:.9"><div class="lbl">Ø2 · NEXT</div><p class="body" style="font-size:21px;margin:12px 0 0">The ~400 large consumers, starting with exporters to the EU</p></div>
+  <div class="abs rv" style="left:874px;top:700px;width:340px;--d:1.0"><div class="lbl">Ø3 · LATER</div><p class="body" style="font-size:21px;margin:12px 0 0">Industrial zones and energy-service companies</p></div>
+  <div class="step1 rv" style="--d:1.15"><b>1st step</b><span>A 3-month pilot on one pipe: measure and prove only, no control</span></div>
+  <div class="src fade" style="--d:1.3">ANME, via La Presse, 11 Aug 2026</div>
+</section>
+
+<!-- ═════════════ 11 · BUSINESS MODEL CANVAS ═════════════ -->
+<section class="slide s11" id="s11" data-title="BUSINESS MODEL CANVAS (WORKING HYPOTHESES)">
+  <h2 class="t rv" style="font-size:57px">BUSINESS MODEL CANVAS (WORKING HYPOTHESES)</h2>
+  <div class="abs lbl rv" style="left:106px;top:166px;font-weight:400;font-size:18px;--d:.1">WE SELL VERIFIED SAVINGS, NOT HARDWARE. VALIDATED FIRST WITH ONE PILOT PLANT PAIR.</div>
+  <div class="bmc fade" style="--d:.15">
+    <div class="cell rv" style="grid-area:kp;--d:.35"><h4>KEY PARTNERS</h4><ul><li>CETIME (industrial testing)</li><li>ANME &amp; Energy Transition Fund</li><li>chiller and CHP integrators</li><li>Hedera</li></ul></div>
+    <div class="cell rv" style="grid-area:ka;--d:.42"><h4>KEY ACTIVITIES</h4><ul><li>Install the edge kit</li><li>run the planner 24/7</li><li>anchor proofs and issue reports</li></ul></div>
+    <div class="cell rv" style="grid-area:kr;--d:.49"><h4>KEY RESOURCES</h4><ul><li>Signed edge firmware (STM32 + ESP32)</li><li>MPC planner + digital twin</li><li>proof chain</li></ul></div>
+    <div class="cell vp rv" style="grid-area:vp;--d:.25"><h4>VALUE PROPOSITION</h4><p>Turn waste heat into cold, and prove every kWh: a lower bill, savings anyone can verify, a site that stays safe offline.</p></div>
+    <div class="cell rv" style="grid-area:cr;--d:.56"><h4>CUSTOMER RELATIONSHIPS</h4><ul><li>3-month pilot in shadow mode, then a subscription</li><li>one shared dashboard for both plants</li></ul></div>
+    <div class="cell rv" style="grid-area:ch;--d:.63"><h4>CHANNELS</h4><ul><li>CETIME and ANME networks</li><li>energy auditors</li><li>industrial zones</li></ul></div>
+    <div class="cell rv" style="grid-area:cs;--d:.7"><h4>CUSTOMER SEGMENTS</h4><ul><li>Large plants with heat to spare (over 800 toe/yr)</li><li>neighbours that buy cold (agri-food, cold storage)</li><li>exporters who must prove energy data</li></ul></div>
+    <div class="cell wide rv" style="grid-area:co;--d:.77"><h4>COST STRUCTURE</h4><ul><li>Edge kits and installation</li><li>cloud and ledger fees (fractions of a cent per proof)</li><li>R&amp;D and field support</li></ul></div>
+    <div class="cell wide rv" style="grid-area:rv;--d:.84"><h4>REVENUE STREAMS (TO TEST)</h4><ul><li>Edge kit sold or leased per pipe</li><li>subscription per verified pipe</li><li>option: share of verified savings</li><li>no prices yet</li></ul></div>
+  </div>
+  <div class="hint abs" style="right:106px;top:172px">click a block to focus</div>
+</section>
+
+<!-- ═════════════ 12 · NEXT STEPS, REALISTICALLY ═════════════ -->
+<section class="slide s12" id="s12" data-title="NEXT STEPS, REALISTICALLY">
+  <h2 class="t rv">NEXT STEPS, REALISTICALLY</h2>
+  <div class="hr grow-x" style="left:106px;top:510px;width:1708px;border-top-style:solid;border-top-width:2.5px;--d:.25"></div>
+  <div class="rm done rv" style="left:106px;--d:.3"><span class="lbl">DONE</span>Working bench: 2 edge nodes, signed chain on Hedera, MPC planner, digital twin, dashboard</div>
+  <div class="dia here pop" style="left:514px;--d:.6"></div>
+  <div class="rm next rv" style="left:552px;background:var(--bg);--d:.7"><span class="lbl">NEXT 3 MONTHS</span>Leak alarm under 2&nbsp;s · a real heat meter · twin study published · field signing on the boards</div>
+  <div class="dia pop" style="left:960px;--d:1.0"></div>
+  <div class="rm pilot rv" style="left:998px;--d:1.1"><span class="lbl">PILOT</span>One real plant pair, shadow mode: measured savings, not simulated</div>
+  <div class="dia pop" style="left:1406px;--d:1.4"></div>
+  <div class="rm later rv" style="left:1444px;background:var(--bg);--d:1.5"><span class="lbl">LATER</span>Industrial zone: many plants, flow prediction with graph neural networks, predictive maintenance per node</div>
+  <div class="banner grow-x" style="left:106px;width:816px;--d:1.8">Shadow mode</div>
+  <div class="banner grow-x" style="left:998px;width:816px;--d:2.0">Measured, not simulated</div>
+</section>
+
+<!-- ═════════════ 13 · PARTNERS READY TO WORK WITH US ═════════════ -->
+<section class="slide s13" id="s13" data-title="PARTNERS READY TO WORK WITH US">
+  <h2 class="t rv">PARTNERS READY TO WORK WITH US</h2>
+  <div class="partners"></div>
+  <p class="abs rv" style="left:106px;top:880px;margin:0;font:500 32px/1.3 var(--sans);--d:1.2">They came to us after the Makeathon. The pilot can start now.</p>
+</section>
+
+<!-- ═════════════ 14 · THANK YOU ═════════════ -->
+<section class="slide s14" id="s14" data-title="THANK YOU">
+  <a class="qr fade" href="https://hashscan.io/testnet/topic/0.0.11444106" target="_blank" rel="noopener" aria-label="QR code: our Hedera topic on HashScan" style="--d:.2">
+    <svg viewBox="-4 -4 41 41" width="330" height="330" shape-rendering="crispEdges"><path class="qr-path" fill="#12355B" d=""/><g class="qr-anim"></g></svg>
+  </a>
+  <div class="qr-cap rv" style="--d:.5">Scan: our proofs, live</div>
+  <svg class="abs fade" style="left:106px;top:752px;--d:.6" width="1708" height="40" viewBox="0 0 1708 40" fill="none" aria-hidden="true">
+    <line x1="2" y1="20" x2="760" y2="20" stroke="#D9631E" stroke-width="6"/>
+    <line x1="2" y1="20" x2="760" y2="20" stroke="#F1F1EF" stroke-width="2" class="flow slow"/>
+    <rect x="760" y="4" width="56" height="32" stroke="#12355B" stroke-width="2.5"/>
+    <line x1="816" y1="20" x2="1706" y2="20" stroke="#12355B" stroke-width="6"/>
+    <line x1="816" y1="20" x2="1706" y2="20" stroke="#F1F1EF" stroke-width="2" class="flow slow"/>
+  </svg>
+  <h2 class="ty rv" style="--d:.8">Thank you</h2>
+  <div class="ty-names rv" style="--d:1.0">Mayssam Hergli · Youssef El Mhamdi · Ons Sassi · Mohamed Amin Haffouz</div>
+</section>
+
+<div id="progress"><i></i></div>
+</div></div>
+
+<div id="nav" aria-label="Deck controls">
+  <button type="button" data-cmd="prev" aria-label="Previous slide">‹</button>
+  <span class="count">01 / 14</span>
+  <button type="button" data-cmd="next" aria-label="Next slide">›</button>
+  <button type="button" data-cmd="notes" title="Speaker notes (N)">NOTES</button>
+  <button type="button" data-cmd="presenter" title="Presenter view (P)">PRESENTER</button>
+  <button type="button" data-cmd="fs" title="Fullscreen (F)">⛶</button>
+  <button type="button" data-cmd="help" title="Keys (?)">?</button>
+</div>
+<div id="notes" hidden><div class="meta"></div><div class="line"></div><div class="extra"></div></div>
+<div id="help" hidden><div class="box">
+  <h3>Keys</h3>
+  <table>
+    <tr><td><kbd>→</kbd><kbd>Space</kbd></td><td>next slide (clickers work too)</td></tr>
+    <tr><td><kbd>←</kbd></td><td>previous slide</td></tr>
+    <tr><td><kbd>7</kbd><kbd>Enter</kbd></td><td>jump to slide 7</td></tr>
+    <tr><td><kbd>F</kbd></td><td>fullscreen</td></tr>
+    <tr><td><kbd>N</kbd></td><td>speaker notes + timer on this screen</td></tr>
+    <tr><td><kbd>P</kbd></td><td>presenter window (notes, next slide, timer)</td></tr>
+    <tr><td><kbd>T</kbd></td><td>start / pause the timer (Shift+T resets)</td></tr>
+    <tr><td><kbd>H</kbd></td><td>hide hints and the progress line</td></tr>
+    <tr><td><kbd>L</kbd><kbd>A</kbd></td><td>slide 08: wet / dry the sensor · backup animation</td></tr>
+    <tr><td><kbd>?</kbd><kbd>Esc</kbd></td><td>this help / close</td></tr>
+  </table>
+</div></div>
+<script src="deck.js"></script>
+</body>
+</html>
