@@ -9,7 +9,10 @@
 // status: 'CONTACTED US' | 'READY TO COLLABORATE' | 'LETTER OF INTENT'
 // offer:  e.g. 'pilot site', 'data', 'expertise', 'funding', 'network'
 const PARTNERS = [
-  // { name: 'Organisation name', offer: 'pilot site', status: 'LETTER OF INTENT', logo: 'assets/logos/org.png' },
+  // offer + status still to fill in, e.g. offer: 'pilot site', status: 'LETTER OF INTENT'
+  { name: 'Warda', offer: '', status: '', logo: 'assets/partners/warda.jpg' },
+  { name: 'ADWYA', offer: '', status: '', logo: 'assets/partners/adwya.jpg' },
+  { name: 'CETIME', offer: '', status: '', logo: 'assets/partners/cetime.jpg' },
 ];
 
 // Speaker lines from the slide brief. A = Mayssam, B = co-presenter. t = target seconds.
@@ -725,17 +728,24 @@ MOD.s11 = {
 MOD.s13 = {
   init(el) {
     const box = qs('.partners', el); box.innerHTML = '';
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const list = PARTNERS.length ? PARTNERS.slice(0, 6) : Array.from({ length: 6 }, () => null);
+    const big = PARTNERS.length > 0 && PARTNERS.length <= 3;
     list.forEach((p, i) => {
       const t = document.createElement('div');
-      t.className = 'ptile rv' + (p ? '' : ' ph');
-      t.style.left = (106 + (i % 3) * 584) + 'px';
-      t.style.top = (240 + Math.floor(i / 3) * 296) + 'px';
-      t.style.setProperty('--d', (0.25 + i * 0.1).toFixed(2));
-      const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-      t.innerHTML = `<div class="logo">${p && p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.name)}">` : '[LOGO]'}</div>` +
-        `<div><div class="pn">${p ? esc(p.name) : 'Name'}</div><div class="po">${p ? esc(p.offer) : 'what they offer: pilot site / data / expertise / funding / network'}</div></div>` +
-        `<div class="tag">${p ? esc(p.status) : 'STATUS'}</div>`;
+      t.className = 'ptile rv' + (p ? '' : ' ph') + (big ? ' big' : '');
+      if (big) { const w = 540, gap = (1708 - list.length * w) / Math.max(1, list.length - 1); t.style.left = (106 + i * (w + (list.length > 1 ? gap : 0))) + 'px'; t.style.top = '286px'; }
+      else { t.style.left = (106 + (i % 3) * 584) + 'px'; t.style.top = (240 + Math.floor(i / 3) * 296) + 'px'; }
+      t.style.setProperty('--d', (0.25 + i * 0.12).toFixed(2));
+      const logo = p && p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.name)} logo">` : '[LOGO]';
+      if (big) {
+        t.innerHTML = `<div class="logo">${logo}</div><div class="pn">${esc(p.name)}</div>` +
+          (p.offer ? `<div class="po">${esc(p.offer)}</div>` : '') + (p.status ? `<div class="tag">${esc(p.status)}</div>` : '');
+      } else {
+        t.innerHTML = `<div class="logo">${logo}</div>` +
+          `<div><div class="pn">${p ? esc(p.name) : 'Name'}</div><div class="po">${p ? esc(p.offer || '') : 'what they offer: pilot site / data / expertise / funding / network'}</div></div>` +
+          ((p ? p.status : 'STATUS') ? `<div class="tag">${p ? esc(p.status) : 'STATUS'}</div>` : '');
+      }
       box.appendChild(t);
     });
   },
