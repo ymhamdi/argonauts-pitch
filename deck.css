@@ -84,8 +84,8 @@ svg .pop,svg .spin,svg .rotor,svg .snow,svg .mag,svg .bolt{transform-box:fill-bo
 .play .cover-title span{animation:rise 1s var(--ease) both;animation-delay:calc(.15s + var(--i)*.055s)}
 @keyframes rise{from{transform:translateY(108%)}}
 .cover-names{position:absolute;left:0;right:0;top:532px;text-align:center;font:500 24px var(--sans);letter-spacing:.01em}
-.cover-tag{position:absolute;left:0;right:0;top:752px;margin:0;text-align:center;font:400 46px/1.1 var(--serif);letter-spacing:.035em}
-.cover-trophy{position:absolute;left:0;right:0;top:862px;text-align:center}
+.cover-tag{position:absolute;left:0;right:0;top:690px;margin:0;text-align:center;font:400 46px/1.1 var(--serif);letter-spacing:.035em}
+.cover-trophy{position:absolute;left:0;right:0;top:800px;text-align:center}
 .cover-trophy span{display:inline-block;border:2px solid var(--navy);padding:10px 22px;font:500 22px var(--sans)}
 
 /* ---------- 02 ---------- */
@@ -272,7 +272,7 @@ svg .pop,svg .spin,svg .rotor,svg .snow,svg .mag,svg .bolt{transform-box:fill-bo
 .qr{position:absolute;right:106px;top:84px;width:300px;height:300px;background:#fff;display:block}
 .qr-cap{position:absolute;right:106px;top:402px;font:700 18px var(--mono);letter-spacing:.04em}
 .ty{position:absolute;left:98px;top:806px;margin:0;font:600 150px/1 var(--sans);letter-spacing:-.035em}
-.team{position:absolute;right:106px;top:782px;display:flex;gap:24px}
+.team{position:absolute;right:106px;top:800px;display:flex;gap:24px}
 .team figure{margin:0;width:160px}
 .team img{display:block;width:160px;height:160px;object-fit:cover;background:var(--tint)}
 .team figcaption{margin-top:12px;font:600 18px/1.25 var(--sans)}
