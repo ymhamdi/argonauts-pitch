@@ -36,6 +36,7 @@ const NOTES = [
   {who: "A", t: 15, line: "[Point to the message from Pâtes Warda on screen.]"},
   {who: "A", t: 20, line: "And we are not alone. Warda, ADWYA and CETIME came to us after the Makeathon, and they are ready to work with us. [one sentence on what the strongest partner offers] The pilot can start now."},
   {who: "A", t: 5, line: "Thank you. Scan the code to open our live dashboard. We're happy to take your questions."},
+  {who: "A", t: 0, line: "Meet the team: Mayssam Hergli, Ons Sassi, Youssef Atig and Youssef El Mhamdi. Leave this slide up during questions."},
   {who: "B", t: 0, line: "Backup for questions: how we test. 7 scenarios × 10 seeds × 3 strategies, every pair on identical conditions. Every number can be replayed: the command and seed are saved next to each result. One change at a time, kept only when the numbers proved it. We also dropped two ideas the numbers didn't support: an end-of-plan cost term (no effect over 70 simulated days) and a solver speed-up (a decision takes at most 1.3 % of its 5-minute slot).", extra: "Jury answers: simulation → we don't claim it for hardware; plan-vs-actual validates the model on the rig first. · Rigged baseline → also –16.5 % / –16.9 % vs the firmware's own thermostat. · Only 0.5 %? → the point is the model: 0.16 K off at every step, now 0.01 K. · Neural network → model-based on purpose, every number explainable; GRU trains in 2 s, waits for rig data."},
 ];
 const WHO = { A: 'Speaker A', B: 'Speaker B' };

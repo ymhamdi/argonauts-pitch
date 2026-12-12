@@ -329,6 +329,14 @@ svg .pop,svg .spin,svg .rotor,svg .snow,svg .mag,svg .bolt{transform-box:fill-bo
 .qr-cap{position:absolute;right:106px;top:402px;font:700 18px var(--mono);letter-spacing:.04em}
 .ty{position:absolute;left:98px;top:806px;margin:0;font:600 150px/1 var(--sans);letter-spacing:-.035em}
 
+/* ---------- meet the team ---------- */
+.u8 .mate{position:absolute;top:360px;width:368px;margin:0}
+.u8 .ph{width:368px;height:368px;border:2.5px solid var(--navy);overflow:hidden;background:#fff}
+.u8 .ph img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.05)}
+.u8 figcaption{margin-top:30px;display:flex;flex-direction:column;gap:6px}
+.u8 .fn{font:600 46px/1.05 var(--sans);letter-spacing:-.02em}
+.u8 .ln{font:700 20px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+
 /* ---------- chrome ---------- */
 #progress{position:absolute;left:0;bottom:0;height:5px;width:100%;pointer-events:none}
 #progress i{display:block;height:100%;width:0;background:var(--navy);opacity:.18;transition:width .45s var(--ease)}
