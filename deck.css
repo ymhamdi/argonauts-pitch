@@ -172,6 +172,47 @@ svg .pop,svg .spin,svg .rotor,svg .snow,svg .mag,svg .bolt{transform-box:fill-bo
 /* ---------- 07 ---------- */
 .bar{position:absolute;height:72px}
 
+/* ---------- 07–10 + backup · update since 5 Dec (all numbers simulated) ---------- */
+.new-tag{position:absolute;right:106px;top:36px;display:flex;font:700 15px/1 var(--mono);letter-spacing:.08em}
+.new-tag span{padding:9px 13px;border:2.5px solid var(--navy)}
+.new-tag span:first-child{background:var(--navy);color:var(--bg)}
+.new-tag span+span{border-left:0}
+.barv{font:600 40px/44px var(--sans);letter-spacing:-.02em;white-space:nowrap}
+.mrow{position:absolute;left:760px;width:1054px;height:150px;border-top:2px dashed var(--navy)}
+.mname{position:absolute;left:0;top:24px;width:540px;font:500 25px/1.25 var(--sans)}
+.mcap{position:absolute;left:0;top:62px;width:520px;font:400 15px/1.4 var(--mono)}
+.mb,.ma{position:absolute;top:20px;font:600 48px/1 var(--sans);letter-spacing:-.02em;white-space:nowrap}
+.mb{left:580px;color:var(--grey)}
+.ma{left:820px}
+.marr{position:absolute;left:770px;top:26px;font:400 34px/1 var(--mono);color:var(--grey)}
+.mtrack{position:absolute;left:580px;top:96px;width:440px;height:30px}
+.mtrack i{position:absolute;left:0;height:10px;display:block}
+.mtrack .b{top:0;background:var(--grey)}
+.mtrack .a{top:16px;background:var(--navy)}
+.mtrack .tgt{position:absolute;left:440px;top:-6px;height:38px;border-left:2.5px solid var(--navy)}
+.mtrack .tgt-l{position:absolute;left:450px;top:4px;font:700 15px var(--mono)}
+.headline{position:absolute;left:106px;top:700px;width:980px;height:270px;background:var(--navy);color:var(--bg);padding:30px 40px}
+.hl-row{display:flex;gap:90px;margin-top:22px}
+.headline .num{font-size:96px}
+.headline .cap{font-size:18px}
+.proto{position:absolute;left:1130px;top:700px;width:684px;height:270px;border:2.5px dashed var(--navy);padding:28px 34px}
+.proto .body{margin:16px 0 0;font-size:23px}
+.proto b{font-weight:700}
+.chip{display:inline-block;margin-top:14px;border:2px solid var(--navy);padding:5px 10px;font:700 14px/1.2 var(--mono);letter-spacing:.06em}
+.chip.grey{border-color:var(--grey);color:var(--grey)}
+.bell{transform-box:fill-box;transform-origin:50% 0;animation:ring 2.6s ease-in-out infinite}
+@keyframes ring{0%,55%,100%{transform:rotate(0)}62%{transform:rotate(12deg)}70%{transform:rotate(-10deg)}78%{transform:rotate(6deg)}86%{transform:rotate(-3deg)}}
+.pulse circle{animation:pls 2.4s ease-in-out infinite}
+.pulse circle:nth-child(2){animation-delay:.4s}
+.pulse circle:nth-child(3){animation-delay:.8s}
+@keyframes pls{0%,100%{opacity:.25}30%{opacity:1}}
+.legend{display:flex;gap:30px;font:400 16px var(--mono)}
+.legend i{display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-1px}
+.rules{position:absolute;left:940px;top:270px;width:874px}
+.rule{display:grid;grid-template-columns:58px 1fr;align-items:start;min-height:150px;padding:20px 0;border-top:2px dashed var(--navy)}
+.rule b{font:700 26px/1.3 var(--mono)}
+.rule p{margin:10px 0 0;font:400 23px/1.36 var(--sans)}
+
 /* ---------- 08 live demo ---------- */
 .live{position:absolute;left:106px;top:84px;font:700 28px var(--mono);letter-spacing:.12em;color:var(--orange);display:flex;align-items:center;gap:16px}
 .ldot{position:relative;width:20px;height:20px;border-radius:50%;background:var(--orange)}
@@ -312,7 +353,7 @@ body.presenter #viewport{display:none}
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){
   .play .rv,.play .fade,.play .grow-x,.play .grow-y,.play .pop,.play .draw,.play .cover-title span{animation:none!important}
-  .flow,.spin,.hw,.needle,.snow,.bolt,.wl,.mag,.rig .rotor,.play .rung,.dot::after,.runner,.ldot::after,.dia.here::after{animation:none!important}
+  .flow,.spin,.hw,.needle,.snow,.bolt,.wl,.mag,.rig .rotor,.play .rung,.dot::after,.runner,.ldot::after,.dia.here::after,.bell,.pulse circle{animation:none!important}
   .slide{transition:none}
 }
 

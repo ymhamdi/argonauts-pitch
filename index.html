@@ -234,23 +234,152 @@
   </div>
 </section>
 
-<!-- ═════════════ 07 · WHAT WE MEASURED ═════════════ -->
-<section class="slide s07" id="s7" data-title="WHAT WE MEASURED">
-  <h2 class="t rv">WHAT WE MEASURED</h2>
-  <div class="abs rv" style="left:100px;top:246px;--d:.2"><div class="num" style="font-size:220px;letter-spacing:-.04em" data-to="23" data-pre="–" data-suf="&#160;%" data-delay=".3" data-dur="1.6">–23&nbsp;%</div></div>
-  <div class="abs cap rv" style="left:106px;top:486px;width:700px;font-size:17px;--d:.4">HEAT INPUT FOR THE SAME COOLING (24 H SIMULATION)</div>
+<!-- ═════════════ 07 · WE TESTED OUR OWN NUMBER (new since 5 Dec; replaces "WHAT WE MEASURED") ═════════════ -->
+<section class="slide u1" id="s7" data-title="WE TESTED OUR OWN NUMBER">
+  <div class="new-tag rv"><span>NEW SINCE 5 DEC</span><span>SIMULATED</span></div>
+  <h2 class="t rv">WE TESTED OUR OWN NUMBER</h2>
+  <p class="lead rv" style="--d:.1">On 5 Dec we showed one simulated day: –21&nbsp;% electricity against a fixed operating plan (–23&nbsp;% on the heater alone). Since then we re-ran it on 10 random seeds, and against a second baseline.</p>
 
-  <div class="abs body rv grey" style="left:900px;top:262px;--d:.3">Rule-based control: <span data-to="5184" data-sep="1" data-delay=".5" data-dur="1.4">5,184</span> Wh</div>
-  <div class="bar grow-x" style="left:900px;top:306px;width:914px;background:#9A9A9A;--d:.5"></div>
-  <div class="abs body rv" style="left:900px;top:412px;--d:.45">ARGONAUTS: <span data-to="3999" data-sep="1" data-delay=".7" data-dur="1.4">3,999</span> Wh</div>
-  <div class="bar grow-x" style="left:900px;top:456px;width:705px;background:#12355B;--d:.7"></div>
-  <div class="bar fade" style="left:1605px;top:456px;width:209px;border:2.5px dashed #12355B;--d:1.7"></div>
+  <div class="abs rv" style="left:100px;top:282px;--d:.2"><div class="num" style="font-size:196px;letter-spacing:-.04em" data-to="20.9" data-dec="1" data-pre="–" data-suf="&#160;%" data-delay=".3" data-dur="1.6">–20.9&nbsp;%</div></div>
+  <div class="abs cap rv" style="left:106px;top:494px;width:760px;font-size:17px;--d:.4">ALL ELECTRICITY VS A FIXED PLAN · 10 SIMULATED DAYS<br>EVERY SEED BETWEEN –20.8&nbsp;% AND –21.0&nbsp;%</div>
 
-  <div class="hr grow-x" style="left:106px;top:604px;width:1708px;--d:1.0"></div>
-  <div class="abs rv" style="left:106px;top:640px;--d:1.1"><div class="num" style="font-size:64px" data-to="100" data-suf="&#160;%" data-delay="1.1">100&nbsp;%</div><div class="cap">time both tanks stayed in band</div></div>
-  <div class="abs rv" style="left:692px;top:640px;--d:1.2"><div class="num" style="font-size:64px">0</div><div class="cap">false alarms in 6 h</div></div>
-  <div class="abs rv" style="left:1278px;top:640px;--d:1.3"><div class="num" style="font-size:64px" data-to="436" data-delay="1.3">436</div><div class="cap">automated tests passing</div></div>
-  <p class="abs body rv" style="left:106px;top:826px;width:1708px;margin:0;padding:26px 34px;border:2px dashed #12355B;font-size:25px;--d:1.5">This is a 24-hour simulation, not a plant. Savings are computed, which is exactly why we sign them. The pilot replaces simulated savings with measured ones.</p>
+  <div class="abs body rv" style="left:960px;top:282px;--d:.3">vs a fixed operating plan</div>
+  <div class="bar grow-x" style="left:960px;top:320px;width:669px;height:52px;background:#12355B;--d:.5"></div>
+  <div class="abs barv rv" style="left:1647px;top:324px;--d:.9">–20.9&nbsp;%</div>
+  <div class="abs body rv" style="left:960px;top:400px;--d:.4">vs the firmware's own thermostat (the system without AI)</div>
+  <div class="bar grow-x" style="left:960px;top:438px;width:528px;height:52px;background:#12355B;--d:.65"></div>
+  <div class="abs barv rv" style="left:1506px;top:442px;--d:1.05">–16.5&nbsp;%</div>
+  <div class="abs body rv" style="left:960px;top:518px;--d:.5">same test with a flat tariff: not a tariff trick</div>
+  <div class="bar grow-x" style="left:960px;top:556px;width:672px;height:52px;background:#12355B;--d:.8"></div>
+  <div class="abs barv rv" style="left:1650px;top:560px;--d:1.2">–21&nbsp;%</div>
+
+  <div class="hr grow-x" style="left:106px;top:656px;width:1708px;--d:1.0"></div>
+  <div class="abs rv" style="left:106px;top:690px;width:536px;--d:1.1"><div class="num" style="font-size:64px" data-to="100" data-suf="&#160;%" data-delay="1.1">100&nbsp;%</div><div class="cap">time temperatures stayed in their bands</div></div>
+  <div class="abs rv" style="left:692px;top:690px;width:536px;--d:1.2"><div class="num" style="font-size:64px">–8.6 to –31&nbsp;%</div><div class="cap">vs the fixed plan under stress: ±5&nbsp;K room temperature, 2× sensor noise, 30&nbsp;% wrong starting estimates, heat-exchanger fouling</div></div>
+  <div class="abs rv" style="left:1278px;top:690px;width:536px;--d:1.3"><div class="num" style="font-size:64px">7 × 10 × 3</div><div class="cap">scenarios × seeds × control strategies on our test bench, every pair on identical conditions</div></div>
+  <p class="abs body rv" style="left:106px;top:892px;width:1708px;margin:0;padding:22px 34px;border:2px dashed #12355B;font-size:23px;--d:1.5">Simulated: our plant simulator, 24&nbsp;h runs, 10 random seeds per scenario. Not rig or field data. Every number is a saved run, with its command and seed, that anyone can replay.</p>
+</section>
+
+<!-- ═════════════ 08 · WE FOUND A BUG AND FIXED IT (new since 5 Dec) ═════════════ -->
+<section class="slide u2" id="s7b" data-title="WE FOUND A BUG AND FIXED IT">
+  <div class="new-tag rv"><span>NEW SINCE 5 DEC</span><span>SIMULATED</span></div>
+  <h2 class="t rv">WE FOUND A BUG AND FIXED IT</h2>
+  <p class="lead rv" style="--d:.1">Our test bench caught it: the model of the “drive” heat exchanger ignored the exchanger's physics, so every plan was 0.16&nbsp;K off. We fixed the model and re-ran the whole bench.</p>
+
+  <svg class="abs fade" style="left:106px;top:290px;--d:.3" width="560" height="170" viewBox="0 0 560 170" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <line x1="4" y1="58" x2="190" y2="58" stroke="#D9631E" stroke-width="14"/>
+    <line x1="4" y1="58" x2="190" y2="58" stroke="#F1F1EF" stroke-width="3" class="flow"/>
+    <rect x="190" y="16" width="190" height="122" stroke="#12355B" stroke-width="3"/>
+    <path d="M206 77h18l12-26l20 52l20-52l20 52l20-52l12 26h18" stroke="#12355B" stroke-width="3"/>
+    <line x1="380" y1="98" x2="556" y2="98" stroke="#12355B" stroke-width="14"/>
+    <line x1="380" y1="98" x2="556" y2="98" stroke="#F1F1EF" stroke-width="3" class="flow"/>
+    <text x="285" y="166" text-anchor="middle" class="svg-lbl" stroke="none">DRIVE EXCHANGER</text>
+    <text x="96" y="34" text-anchor="middle" class="svg-cap" style="fill:#D9631E" stroke="none">hot water in</text>
+    <text x="468" y="74" text-anchor="middle" class="svg-cap" stroke="none">to the chiller</text>
+  </svg>
+  <div class="abs rv" style="left:106px;top:510px;width:560px;--d:.5"><div class="lbl orange">BEFORE: EVERY PLAN OFF BY</div><div class="num orange" style="font-size:92px;margin-top:10px">0.16&nbsp;K</div></div>
+  <div class="abs rv" style="left:106px;top:700px;width:560px;--d:.7"><div class="lbl">AFTER: ESTIMATION IMPROVED IN</div><div class="num" style="font-size:92px;margin-top:10px">7 / 7</div><div class="cap">test scenarios</div></div>
+
+  <div class="abs lbl rv" style="left:760px;top:282px;--d:.3">METRIC (SIMULATED)</div>
+  <div class="abs lbl rv grey" style="left:1340px;top:282px;--d:.3">BEFORE</div>
+  <div class="abs lbl rv" style="left:1580px;top:282px;--d:.3">AFTER THE FIX</div>
+  <div class="mrow rv" style="top:318px;--d:.4"><div class="mname">1-hour prediction error</div><div class="mcap">how far the model's 1-hour forecast lands from the simulated truth</div><div class="mb">0.74&nbsp;K</div><div class="marr">→</div><div class="ma">0.01&nbsp;K</div><div class="mtrack"><i class="b grow-x" style="width:440px;--d:.8"></i><i class="a grow-x" style="width:6px;--d:1.1"></i></div></div>
+  <div class="mrow rv" style="top:468px;--d:.5"><div class="mname">Kalman filter error (RMSE)</div><div class="mcap">state estimate vs simulated truth</div><div class="mb">9.1&nbsp;mK</div><div class="marr">→</div><div class="ma">6.9&nbsp;mK</div><div class="mtrack"><i class="b grow-x" style="width:440px;--d:.9"></i><i class="a grow-x" style="width:334px;--d:1.2"></i></div></div>
+  <div class="mrow rv" style="top:618px;--d:.6"><div class="mname">Kalman filter consistency (NIS/dof)</div><div class="mcap">1 = perfect: the filter's stated uncertainty matches its real errors</div><div class="mb">0.07</div><div class="marr">→</div><div class="ma">0.75</div><div class="mtrack"><i class="b grow-x" style="width:31px;--d:1.0"></i><i class="a grow-x" style="width:330px;--d:1.3"></i><span class="tgt"></span><span class="tgt-l">1</span></div></div>
+  <div class="mrow rv" style="top:768px;--d:.7"><div class="mname">Exchanger parameter error (UA_drive)</div><div class="mcap">estimated vs true value of the drive exchanger's UA</div><div class="mb">3.7&nbsp;%</div><div class="marr">→</div><div class="ma">0.04&nbsp;%</div><div class="mtrack"><i class="b grow-x" style="width:440px;--d:1.1"></i><i class="a grow-x" style="width:5px;--d:1.4"></i></div></div>
+  <div class="hr grow-x" style="left:760px;top:918px;width:1054px;--d:.8"></div>
+</section>
+
+<!-- ═════════════ 09 · LESS MARGIN, SAME SAFETY (new since 5 Dec) ═════════════ -->
+<section class="slide u3" id="s7c" data-title="LESS MARGIN, SAME SAFETY">
+  <div class="new-tag rv"><span>NEW SINCE 5 DEC</span><span>SIMULATED</span></div>
+  <h2 class="t rv">LESS MARGIN, SAME SAFETY</h2>
+  <p class="lead rv" style="--d:.1">A correct model let us remove a safety margin that was only there to hide the bug.</p>
+  <div class="vr grow-y" style="left:667px;top:262px;height:360px;--d:.3"></div>
+  <div class="vr grow-y" style="left:1253px;top:262px;height:360px;--d:.35"></div>
+
+  <div class="col rv" style="left:106px;top:262px;--d:.2"><div class="lbl">Ø1 · ENERGY</div></div>
+  <div class="abs rv" style="left:106px;top:312px;width:536px;--d:.35"><div class="num" data-to="0.54" data-dec="2" data-pre="–" data-suf="&#160;%" data-delay=".5">–0.54&nbsp;%</div><div class="cap">per simulated day: 4,463&nbsp;→&nbsp;4,439&nbsp;Wh<br>lower on 10 of 10 seeds</div></div>
+  <div class="abs rv" style="left:106px;top:500px;width:536px;--d:.5"><div class="num" style="font-size:44px">–0.3 to –1.1&nbsp;%</div><div class="cap">across the other scenarios</div></div>
+
+  <div class="col rv" style="left:692px;top:262px;--d:.3"><div class="lbl">Ø2 · WHY IT WORKS</div></div>
+  <svg class="abs fade" style="left:692px;top:312px;--d:.5" width="536" height="300" viewBox="0 0 536 300" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-label="Schematic: before the fix a margin kept the plan away from the band edge; after the fix the margin is gone and the plan runs closer to the edge">
+    <defs><pattern id="hatch9" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#9A9A9A" stroke-width="3"/></pattern></defs>
+    <g>
+      <text x="0" y="18" class="svg-lbl" stroke="none" style="fill:#9A9A9A">BEFORE</text>
+      <line x1="0" y1="52" x2="248" y2="52" stroke="#12355B" stroke-width="2.5" stroke-dasharray="8 7"/>
+      <rect x="0" y="56" width="248" height="70" fill="url(#hatch9)" opacity=".7"/>
+      <path d="M0 158c30-14 52 10 82 0s52-14 82 0s52 12 84-2" stroke="#12355B" stroke-width="3.5"/>
+      <text x="124" y="98" text-anchor="middle" class="svg-cap" stroke="none" style="font-weight:700;fill:#12355B">margin</text>
+    </g>
+    <g>
+      <text x="288" y="18" class="svg-lbl" stroke="none">AFTER</text>
+      <line x1="288" y1="52" x2="536" y2="52" stroke="#12355B" stroke-width="2.5" stroke-dasharray="8 7"/>
+      <path d="M288 84c30-14 52 10 82 0s52-14 82 0s52 12 84-2" stroke="#12355B" stroke-width="3.5" class="draw" pathLength="1" style="--d:1"/>
+      <path d="M412 150v-50" stroke="#12355B" stroke-width="2.5"/><path d="M403 110l9-12l9 12" stroke="#12355B" stroke-width="2.5"/>
+    </g>
+    <text x="0" y="206" class="svg-cap" stroke="none">- - band edge &#160;&#160;— plan</text>
+    <text x="0" y="238" class="svg-cap" stroke="none">The margin covered the model's 0.16&#160;K bias.</text>
+    <text x="0" y="262" class="svg-cap" stroke="none">Model right: the plan may run closer to the edge.</text>
+    <text x="0" y="292" class="svg-cap" stroke="none" style="fill:#9A9A9A">schematic, not to scale</text>
+  </svg>
+
+  <div class="col rv" style="left:1278px;top:262px;--d:.4"><div class="lbl">Ø3 · SAFETY UNCHANGED</div></div>
+  <div class="abs rv" style="left:1278px;top:312px;width:536px;--d:.55"><div class="num" data-to="100" data-suf="&#160;%" data-delay=".6">100&nbsp;%</div><div class="cap">time in band</div></div>
+  <div class="abs rv" style="left:1278px;top:470px;width:536px;--d:.65"><div class="num">0</div><div class="cap">safety cut-outs of the cooler (Peltier)</div></div>
+
+  <div class="hr grow-x" style="left:106px;top:660px;width:1708px;--d:.8"></div>
+  <div class="headline rv" style="--d:.95">
+    <div class="lbl">NEW HEADLINE · SIMULATED</div>
+    <div class="hl-row">
+      <div><div class="num" data-to="21.4" data-dec="1" data-pre="–" data-suf="&#160;%" data-delay="1.1">–21.4&nbsp;%</div><div class="cap">vs the fixed plan</div></div>
+      <div><div class="num" data-to="16.9" data-dec="1" data-pre="–" data-suf="&#160;%" data-delay="1.2">–16.9&nbsp;%</div><div class="cap">vs the firmware's thermostat</div></div>
+    </div>
+  </div>
+  <div class="proto rv" style="--d:1.1">
+    <div class="lbl">TODAY'S SMALLER PROTOTYPE (17&nbsp;W PELTIER) · SIMULATED</div>
+    <p class="body">Energy gain about 0 (–1.1&nbsp;% under fouling): there the gain is accuracy. Only the AI keeps the cold tank in its band: <b>97.9&nbsp;%</b> of the time, against <b>0&nbsp;%</b> for the fixed plan.</p>
+  </div>
+</section>
+
+<!-- ═════════════ 10 · WHAT IS NEXT: THE RIG (new since 5 Dec) ═════════════ -->
+<section class="slide u4" id="s7d" data-title="WHAT IS NEXT: THE RIG">
+  <div class="new-tag rv"><span>NEW SINCE 5 DEC</span><span>SIMULATED</span></div>
+  <h2 class="t rv">WHAT IS NEXT: THE RIG</h2>
+  <p class="lead rv" style="--d:.1">Built since 5 Dec and switched off by default, so the demo runs exactly as tested. Each one is waiting for real rig data.</p>
+  <div class="vr grow-y" style="left:667px;top:262px;height:620px;--d:.3"></div>
+  <div class="vr grow-y" style="left:1253px;top:262px;height:620px;--d:.35"></div>
+
+  <!-- Ø1 descaling alarm -->
+  <svg class="abs fade" style="left:106px;top:266px;--d:.3" width="220" height="96" viewBox="0 0 220 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="48" cy="48" r="44" stroke="#12355B" stroke-width="3"/>
+    <circle cx="48" cy="48" r="33" stroke="#9A9A9A" stroke-width="9" stroke-dasharray="9 7"/>
+    <g class="bell" stroke="#D9631E" stroke-width="3"><path d="M134 66h48l-7-9V39a17 17 0 0 0-34 0v18z"/><path d="M151 72a7 7 0 0 0 14 0"/><path d="M158 16v6"/></g>
+    <g stroke="#D9631E" stroke-width="3"><path class="hw" style="--k:0" d="M194 30a22 22 0 0 1 0 26"/><path class="hw" style="--k:1" d="M204 24a32 32 0 0 1 0 38"/></g>
+  </svg>
+  <div class="col rv" style="left:106px;top:384px;--d:.35"><div class="lbl">Ø1 · DESCALING ALARM</div><div class="chip">BUILT · OFF BY DEFAULT</div><p class="body">Watches the heat exchangers for fouling and says when to descale.</p></div>
+  <div class="abs rv" style="left:106px;top:600px;width:536px;--d:.55"><div class="num" style="font-size:64px">10 / 10</div><div class="cap">simulated fouling cases caught, about 5.5&nbsp;h after efficiency dropped 15&nbsp;%</div></div>
+  <div class="abs rv" style="left:106px;top:770px;width:536px;--d:.65"><div class="num" style="font-size:44px">0</div><div class="cap">false alarms in 1,440 simulated hours</div></div>
+
+  <!-- Ø2 plan vs actual -->
+  <svg class="abs fade" style="left:692px;top:266px;--d:.4" width="220" height="96" viewBox="0 0 220 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M4 92H216M4 92V4" stroke="#12355B" stroke-width="2"/>
+    <path d="M12 70c30-46 60 14 96-20s66-24 104-8" stroke="#12355B" stroke-width="3.5"/>
+    <path d="M12 74c30-46 60 14 96-20s66-24 104-8" stroke="#12355B" stroke-width="2.5" stroke-dasharray="7 7" class="flow slow"/>
+  </svg>
+  <div class="col rv" style="left:692px;top:384px;--d:.45"><div class="lbl">Ø2 · LIVE PLAN VS ACTUAL</div><div class="chip">BUILT · OFF BY DEFAULT</div><p class="body">Scores the planner's predictions against reality while it runs. It is the tool that will validate our model on the rig.</p></div>
+  <div class="abs rv" style="left:692px;top:600px;width:536px;--d:.65"><div class="num" style="font-size:64px">0.004&nbsp;K</div><div class="cap">its agreement with the true value (simulated)</div></div>
+
+  <!-- Ø3 GRU forecaster -->
+  <svg class="abs fade" style="left:1278px;top:266px;--d:.5" width="220" height="96" viewBox="0 0 220 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <g stroke="#12355B" stroke-width="3"><rect x="6" y="42" width="44" height="44"/><rect x="88" y="42" width="44" height="44"/><rect x="170" y="42" width="44" height="44"/><path d="M50 64h38"/><path d="M132 64h38"/><path d="M80 58l8 6l-8 6"/><path d="M162 58l8 6l-8 6"/><path d="M28 42V14h164v28"/><path d="M186 34l6 8l6-8"/></g>
+    <g class="pulse"><circle cx="28" cy="64" r="6" fill="#12355B"/><circle cx="110" cy="64" r="6" fill="#12355B"/><circle cx="192" cy="64" r="6" fill="#12355B"/></g>
+  </svg>
+  <div class="col rv" style="left:1278px;top:384px;--d:.55"><div class="lbl">Ø3 · NEURAL FORECASTER (GRU)</div><div class="chip grey">TRAINED · NOT IN THE LOOP</div><p class="body">Forecasts tank temperatures. It stays out of the control loop until real rig data makes it meaningful.</p></div>
+  <div class="abs rv" style="left:1278px;top:600px;width:536px;--d:.75"><div class="num" style="font-size:64px">~1/5</div><div class="cap">of the error of a “nothing changes” forecast (simulator data)</div></div>
+  <div class="abs rv" style="left:1278px;top:770px;width:536px;--d:.85"><div class="num" style="font-size:44px">~2&nbsp;s</div><div class="cap">to train on a laptop GPU</div></div>
+
+  <div class="banner grow-x" style="left:106px;top:920px;width:1708px;height:100px;line-height:100px;--d:1.1">It is simulated. The rig is next.</div>
 </section>
 
 <!-- ═════════════ 08 · LIVE: CAUSE A LEAK ═════════════ -->
@@ -321,7 +450,7 @@
   <div class="col rv" style="left:1278px;top:436px;--d:.65"><div class="lbl">Ø3 · SAFETY</div><p class="body" style="font-size:31px;line-height:1.3">The plant protects itself even with the network down.</p></div>
 
   <div class="hr grow-x" style="left:106px;top:700px;width:1708px;--d:.8"></div>
-  <div class="abs rv" style="left:106px;top:742px;width:536px;--d:.9"><div class="num" data-to="23" data-pre="–" data-suf="&#160;%" data-delay=".9">–23&nbsp;%</div><div class="cap">heat input (simulated)</div></div>
+  <div class="abs rv" style="left:106px;top:742px;width:536px;--d:.9"><div class="num" data-to="21" data-pre="–" data-suf="&#160;%" data-delay=".9">–21&nbsp;%</div><div class="cap">electricity vs a fixed plan (simulated)</div></div>
   <div class="abs rv" style="left:692px;top:742px;width:536px;--d:1.0"><div class="num"><span style="font-size:34px;font-weight:500;letter-spacing:0;margin-right:10px">up to</span><span data-to="60" data-suf="&#160;%" data-delay="1.0">60&nbsp;%</span></div><div class="cap">of self-financing covered by the Energy Transition Fund</div></div>
   <div class="abs rv" style="left:1278px;top:742px;width:536px;--d:1.1"><div class="num">0</div><div class="cap">network needed to stop</div></div>
 </section>
@@ -364,9 +493,9 @@
 <section class="slide s12" id="s12" data-title="NEXT STEPS, REALISTICALLY">
   <h2 class="t rv">NEXT STEPS, REALISTICALLY</h2>
   <div class="hr grow-x" style="left:106px;top:510px;width:1708px;border-top-style:solid;border-top-width:2.5px;--d:.25"></div>
-  <div class="rm done rv" style="left:106px;--d:.3"><span class="lbl">DONE</span>Working bench: 2 edge nodes, signed chain on Hedera, MPC planner, digital twin, dashboard</div>
+  <div class="rm done rv" style="left:106px;--d:.3"><span class="lbl">DONE</span>Working bench: 2 edge nodes, signed chain on Hedera, MPC planner re-tested on 10 seeds, digital twin, dashboard</div>
   <div class="dia here pop" style="left:514px;--d:.6"></div>
-  <div class="rm next rv" style="left:552px;background:var(--bg);--d:.7"><span class="lbl">NEXT 3 MONTHS</span>Leak alarm under 2&nbsp;s · a real heat meter · twin study published · field signing on the boards</div>
+  <div class="rm next rv" style="left:552px;background:var(--bg);--d:.7"><span class="lbl">NEXT 3 MONTHS</span>Leak alarm under 2&nbsp;s · a real heat meter · plan-vs-actual check on the rig · field signing on the boards</div>
   <div class="dia pop" style="left:960px;--d:1.0"></div>
   <div class="rm pilot rv" style="left:998px;--d:1.1"><span class="lbl">PILOT</span>One real plant pair, shadow mode: measured savings, not simulated</div>
   <div class="dia pop" style="left:1406px;--d:1.4"></div>
@@ -398,12 +527,32 @@
   <h2 class="ty rv" style="--d:.8">Thank you</h2>
 </section>
 
+<!-- ═════════════ 18 · BACKUP: HOW WE WORK (for questions) ═════════════ -->
+<section class="slide u5" id="s15" data-title="BACKUP · HOW WE WORK">
+  <div class="new-tag rv"><span>BACKUP</span><span>SIMULATED</span></div>
+  <h2 class="t rv">HOW WE WORK</h2>
+  <p class="lead rv" style="--d:.1">Every number in the update comes from one test bench, and every run can be replayed.</p>
+  <div class="abs lbl rv" style="left:178px;top:270px;--d:.2">10 RANDOM SEEDS →</div>
+  <div class="abs lbl rv" style="left:106px;top:640px;transform:rotate(-90deg);transform-origin:left top;--d:.2">7 SCENARIOS</div>
+  <svg class="abs bench" style="left:178px;top:310px" width="652" height="398" viewBox="0 0 652 398" aria-label="Grid of 7 scenarios by 10 seeds; each cell runs the AI planner, the fixed plan and the thermostat"><g class="pop" style="--d:0.30"><rect x="0" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="10" width="11" height="34" fill="#12355B"/><rect x="24" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.34"><rect x="66" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="10" width="11" height="34" fill="#12355B"/><rect x="90" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.38"><rect x="132" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="10" width="11" height="34" fill="#12355B"/><rect x="156" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.42"><rect x="198" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="10" width="11" height="34" fill="#12355B"/><rect x="222" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.46"><rect x="264" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="10" width="11" height="34" fill="#12355B"/><rect x="288" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.50"><rect x="330" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="10" width="11" height="34" fill="#12355B"/><rect x="354" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.54"><rect x="396" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="10" width="11" height="34" fill="#12355B"/><rect x="420" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.58"><rect x="462" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="10" width="11" height="34" fill="#12355B"/><rect x="486" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.62"><rect x="528" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="10" width="11" height="34" fill="#12355B"/><rect x="552" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.66"><rect x="594" y="0" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="10" width="11" height="34" fill="#12355B"/><rect x="618" y="10" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="10" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.33"><rect x="0" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="68" width="11" height="34" fill="#12355B"/><rect x="24" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.37"><rect x="66" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="68" width="11" height="34" fill="#12355B"/><rect x="90" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.41"><rect x="132" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="68" width="11" height="34" fill="#12355B"/><rect x="156" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.45"><rect x="198" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="68" width="11" height="34" fill="#12355B"/><rect x="222" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.49"><rect x="264" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="68" width="11" height="34" fill="#12355B"/><rect x="288" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.53"><rect x="330" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="68" width="11" height="34" fill="#12355B"/><rect x="354" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.57"><rect x="396" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="68" width="11" height="34" fill="#12355B"/><rect x="420" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.61"><rect x="462" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="68" width="11" height="34" fill="#12355B"/><rect x="486" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.65"><rect x="528" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="68" width="11" height="34" fill="#12355B"/><rect x="552" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.69"><rect x="594" y="58" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="68" width="11" height="34" fill="#12355B"/><rect x="618" y="68" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="68" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.36"><rect x="0" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="126" width="11" height="34" fill="#12355B"/><rect x="24" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.40"><rect x="66" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="126" width="11" height="34" fill="#12355B"/><rect x="90" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.44"><rect x="132" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="126" width="11" height="34" fill="#12355B"/><rect x="156" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.48"><rect x="198" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="126" width="11" height="34" fill="#12355B"/><rect x="222" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.52"><rect x="264" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="126" width="11" height="34" fill="#12355B"/><rect x="288" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.56"><rect x="330" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="126" width="11" height="34" fill="#12355B"/><rect x="354" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.60"><rect x="396" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="126" width="11" height="34" fill="#12355B"/><rect x="420" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.64"><rect x="462" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="126" width="11" height="34" fill="#12355B"/><rect x="486" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.68"><rect x="528" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="126" width="11" height="34" fill="#12355B"/><rect x="552" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.72"><rect x="594" y="116" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="126" width="11" height="34" fill="#12355B"/><rect x="618" y="126" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="126" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.39"><rect x="0" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="184" width="11" height="34" fill="#12355B"/><rect x="24" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.43"><rect x="66" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="184" width="11" height="34" fill="#12355B"/><rect x="90" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.47"><rect x="132" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="184" width="11" height="34" fill="#12355B"/><rect x="156" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.51"><rect x="198" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="184" width="11" height="34" fill="#12355B"/><rect x="222" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.55"><rect x="264" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="184" width="11" height="34" fill="#12355B"/><rect x="288" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.59"><rect x="330" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="184" width="11" height="34" fill="#12355B"/><rect x="354" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.63"><rect x="396" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="184" width="11" height="34" fill="#12355B"/><rect x="420" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.67"><rect x="462" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="184" width="11" height="34" fill="#12355B"/><rect x="486" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.71"><rect x="528" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="184" width="11" height="34" fill="#12355B"/><rect x="552" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.75"><rect x="594" y="174" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="184" width="11" height="34" fill="#12355B"/><rect x="618" y="184" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="184" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.42"><rect x="0" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="242" width="11" height="34" fill="#12355B"/><rect x="24" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.46"><rect x="66" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="242" width="11" height="34" fill="#12355B"/><rect x="90" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.50"><rect x="132" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="242" width="11" height="34" fill="#12355B"/><rect x="156" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.54"><rect x="198" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="242" width="11" height="34" fill="#12355B"/><rect x="222" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.58"><rect x="264" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="242" width="11" height="34" fill="#12355B"/><rect x="288" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.62"><rect x="330" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="242" width="11" height="34" fill="#12355B"/><rect x="354" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.66"><rect x="396" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="242" width="11" height="34" fill="#12355B"/><rect x="420" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.70"><rect x="462" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="242" width="11" height="34" fill="#12355B"/><rect x="486" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.74"><rect x="528" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="242" width="11" height="34" fill="#12355B"/><rect x="552" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.78"><rect x="594" y="232" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="242" width="11" height="34" fill="#12355B"/><rect x="618" y="242" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="242" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.45"><rect x="0" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="300" width="11" height="34" fill="#12355B"/><rect x="24" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.49"><rect x="66" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="300" width="11" height="34" fill="#12355B"/><rect x="90" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.53"><rect x="132" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="300" width="11" height="34" fill="#12355B"/><rect x="156" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.57"><rect x="198" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="300" width="11" height="34" fill="#12355B"/><rect x="222" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.61"><rect x="264" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="300" width="11" height="34" fill="#12355B"/><rect x="288" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.65"><rect x="330" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="300" width="11" height="34" fill="#12355B"/><rect x="354" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.69"><rect x="396" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="300" width="11" height="34" fill="#12355B"/><rect x="420" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.73"><rect x="462" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="300" width="11" height="34" fill="#12355B"/><rect x="486" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.77"><rect x="528" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="300" width="11" height="34" fill="#12355B"/><rect x="552" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.81"><rect x="594" y="290" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="300" width="11" height="34" fill="#12355B"/><rect x="618" y="300" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="300" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.48"><rect x="0" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="9" y="358" width="11" height="34" fill="#12355B"/><rect x="24" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="39" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.52"><rect x="66" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="75" y="358" width="11" height="34" fill="#12355B"/><rect x="90" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="105" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.56"><rect x="132" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="141" y="358" width="11" height="34" fill="#12355B"/><rect x="156" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="171" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.60"><rect x="198" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="207" y="358" width="11" height="34" fill="#12355B"/><rect x="222" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="237" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.64"><rect x="264" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="273" y="358" width="11" height="34" fill="#12355B"/><rect x="288" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="303" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.68"><rect x="330" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="339" y="358" width="11" height="34" fill="#12355B"/><rect x="354" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="369" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.72"><rect x="396" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="405" y="358" width="11" height="34" fill="#12355B"/><rect x="420" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="435" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.76"><rect x="462" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="471" y="358" width="11" height="34" fill="#12355B"/><rect x="486" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="501" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.80"><rect x="528" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="537" y="358" width="11" height="34" fill="#12355B"/><rect x="552" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="567" y="358" width="11" height="34" fill="#D4D6D8"/></g><g class="pop" style="--d:0.84"><rect x="594" y="348" width="58" height="50" fill="none" stroke="#12355B" stroke-width="2"/><rect x="603" y="358" width="11" height="34" fill="#12355B"/><rect x="618" y="358" width="11" height="34" fill="#9A9A9A"/><rect x="633" y="358" width="11" height="34" fill="#D4D6D8"/></g></svg>
+  <div class="abs rv" style="left:178px;top:740px;width:680px;--d:.9">
+    <div class="legend"><span><i style="background:#12355B"></i>AI planner</span><span><i style="background:#9A9A9A"></i>fixed plan</span><span><i style="background:#D4D6D8"></i>firmware thermostat</span></div>
+    <div class="cap">210 simulated 24&nbsp;h runs: the 3 strategies on identical conditions in every cell</div>
+  </div>
+  <div class="rules">
+    <div class="rule rv" style="--d:.4"><b>1</b><div><div class="lbl">REPLAYABLE</div><p>The command and the seed are saved next to every result.</p></div></div>
+    <div class="rule rv" style="--d:.5"><b>2</b><div><div class="lbl">ONE CHANGE AT A TIME</div><p>We keep only what the numbers prove.</p></div></div>
+    <div class="rule rv" style="--d:.6"><b>3</b><div><div class="lbl">TRIED AND DROPPED</div><p>An extra end-of-plan cost term: no effect over 70 simulated days. A faster solver: not needed, a decision uses at most 1.3&nbsp;% of its 5-minute slot.</p></div></div>
+    <div class="rule rv" style="--d:.7"><b>4</b><div><div class="lbl">FROZEN DEMO</div><p>New features are opt-in and off by default. 452 automated tests pass.</p></div></div>
+  </div>
+</section>
+
 <div id="progress"><i></i></div>
 </div></div>
 
 <div id="nav" aria-label="Deck controls">
   <button type="button" data-cmd="prev" aria-label="Previous slide">‹</button>
-  <span class="count">01 / 14</span>
+  <span class="count">01 / 18</span>
   <button type="button" data-cmd="next" aria-label="Next slide">›</button>
   <button type="button" data-cmd="notes" title="Speaker notes (N)">NOTES</button>
   <button type="button" data-cmd="presenter" title="Presenter view (P)">PRESENTER</button>
@@ -422,7 +571,7 @@
     <tr><td><kbd>P</kbd></td><td>presenter window (notes, next slide, timer)</td></tr>
     <tr><td><kbd>T</kbd></td><td>start / pause the timer (Shift+T resets)</td></tr>
     <tr><td><kbd>H</kbd></td><td>hide hints and the progress line</td></tr>
-    <tr><td><kbd>L</kbd><kbd>A</kbd></td><td>slide 08: wet / dry the sensor · backup animation</td></tr>
+    <tr><td><kbd>L</kbd><kbd>A</kbd></td><td>LIVE slide (11): wet / dry the sensor · backup animation</td></tr>
     <tr><td><kbd>?</kbd><kbd>Esc</kbd></td><td>this help / close</td></tr>
   </table>
 </div></div>
