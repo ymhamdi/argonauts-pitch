@@ -316,6 +316,20 @@ svg .pop,svg .spin,svg .rotor,svg .snow,svg .mag,svg .bolt{transform-box:fill-bo
 .ptile.big .po{font:400 24px/1.35 var(--sans);margin-top:12px}
 .ptile.big .tag{position:static;margin-top:auto;font-size:16px}
 
+/* ---------- where it plugs in (real sites, public data) ---------- */
+.u6 .col .body{margin:14px 0 0}
+.u6 .col .cap{margin-top:12px}
+.u6 .body.plus{margin:10px 0 0;font-size:21px;line-height:1.36}
+
+/* ---------- from our pilot partner ---------- */
+.u7 .pq{position:absolute;left:106px;top:236px;width:980px;display:flex;flex-direction:column;gap:44px}
+.u7 .logo{width:200px;height:200px;background:#fff}
+.u7 .logo img{width:100%;height:100%;object-fit:contain;display:block}
+.u7 .quote{margin:0;border-left:4px solid var(--orange);padding:4px 0 4px 40px;font:500 48px/1.25 var(--sans);color:var(--navy)}
+.u7 .who{padding-left:44px}
+.u7 .who .cap{margin-top:6px}
+.u7 .msg{position:absolute;right:106px;top:236px;height:700px;width:auto;border:2.5px solid var(--navy);display:block}
+
 /* ---------- 14 ---------- */
 .qr{position:absolute;right:106px;top:84px;width:300px;height:300px;background:#fff;display:block}
 .qr-cap{position:absolute;right:106px;top:402px;font:700 18px var(--mono);letter-spacing:.04em}

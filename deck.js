@@ -5,7 +5,7 @@
 
 /* ───────────── content you may need to edit ───────────── */
 
-// Partners slide (16). Only show a logo if that partner agreed to be shown.
+// Partners slide (18). Only show a logo if that partner agreed to be shown.
 // status: 'CONTACTED US' | 'READY TO COLLABORATE' | 'LETTER OF INTENT'
 // offer:  e.g. 'pilot site', 'data', 'expertise', 'funding', 'network'
 const PARTNERS = [
@@ -32,6 +32,8 @@ const NOTES = [
   {who: "B", t: 25, line: "The market is concentrated. Out of about 5,000 industrial companies, around 400 large consumers use 70 % of industrial energy, and they are already audited by law. We start with ten sites that have heat to spare and cold to buy, through a three-month pilot on one pipe that only measures and proves.", extra: "Short: About 400 plants use 70 % of industrial energy, and they are audited by law. We start with ten."},
   {who: "B", t: 30, line: "We sell verified savings, not hardware. Our customers are large plants with heat to spare, the neighbours who buy cold, and exporters who must prove their energy data. They pay for an edge kit per pipe and a subscription per verified pipe, and later maybe a share of verified savings. These are working hypotheses: there are no prices yet, the pilot will set them.", extra: "Short: We sell verified savings, not hardware: a kit per pipe plus a subscription per verified pipe. The pilot will set the prices. → hand over to A"},
   {who: "A", t: 20, line: "Today we have a working bench: two edge nodes, a signed chain on Hedera, the planner, the twin and the dashboard. In the next three months we harden it. Then comes a pilot on one real plant pair, in shadow mode: measured savings, not simulated. Our ask is simple: one plant pair for that pilot."},
+  {who: "A", t: 20, line: "These plants already run trigeneration or heat recovery. Our prototype mirrors their layout at bench scale; our layer plugs in on top. We are not installed there yet: the pilot is the first step."},
+  {who: "A", t: 15, line: "[Read the quote from {{NAME}}, {{TITLE}}, Pâtes Warda: {{QUOTE}}]"},
   {who: "A", t: 20, line: "And we are not alone. Warda, ADWYA and CETIME came to us after the Makeathon, and they are ready to work with us. [one sentence on what the strongest partner offers] The pilot can start now."},
   {who: "A", t: 5, line: "Thank you. Scan the code to open our live dashboard. We're happy to take your questions."},
   {who: "B", t: 0, line: "Backup for questions: how we test. 7 scenarios × 10 seeds × 3 strategies, every pair on identical conditions. Every number can be replayed: the command and seed are saved next to each result. One change at a time, kept only when the numbers proved it. We also dropped two ideas the numbers didn't support: an end-of-plan cost term (no effect over 70 simulated days) and a solver speed-up (a decision takes at most 1.3 % of its 5-minute slot).", extra: "Jury answers: simulation → we don't claim it for hardware; plan-vs-actual validates the model on the rig first. · Rigged baseline → also –16.5 % / –16.9 % vs the firmware's own thermostat. · Only 0.5 %? → the point is the model: 0.16 K off at every step, now 0.01 K. · Neural network → model-based on purpose, every number explainable; GRU trains in 2 s, waits for rig data."},
