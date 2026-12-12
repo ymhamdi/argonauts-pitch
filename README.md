@@ -4,15 +4,15 @@ Interactive web version of the ARGONAUTS pitch deck: **smart & provable trigener
 
 **Live:** https://ymhamdi.github.io/argonauts-pitch/
 
-20 slides (19 + 1 backup for questions), with motion on the diagrams and two interactive pieces.
+21 slides (20 + 1 backup for questions), with motion on the diagrams and two interactive pieces.
 
-**Update since the 5 Dec pitch (slides 07–10, plus backup slide 20).** Every number on them is simulated (plant simulator, 24 h runs, 10 random seeds per scenario) and labelled so:
+**Update since the 5 Dec pitch (slides 07–10, plus backup slide 21).** Every number on them is simulated (plant simulator, 24 h runs, 10 random seeds per scenario) and labelled so:
 
 - **07 We tested our own number**: the 5 Dec result re-run on 10 seeds, against the fixed plan and the firmware's thermostat, with a flat tariff and under stress (replaces the old “What we measured”).
 - **08 We found a bug and fixed it**: the drive-exchanger model, before/after on 4 metrics.
 - **09 Less margin, same safety**: the margin the bug needed is gone; new headline –21.4 % / –16.9 %.
 - **10 What is next: the rig**: descaling alarm, live plan-vs-actual, GRU forecaster waiting for rig data.
-- **20 Backup · How we work**: test bench, replayable runs, what we tried and dropped.
+- **21 Backup · How we work**: test bench, replayable runs, what we tried and dropped.
 
 Interactive pieces:
 
