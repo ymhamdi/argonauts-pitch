@@ -191,13 +191,22 @@ svg .pop,svg .spin,svg .rotor,svg .snow,svg .mag,svg .bolt{transform-box:fill-bo
 .mtrack .a{top:16px;background:var(--navy)}
 .mtrack .tgt{position:absolute;left:440px;top:-6px;height:38px;border-left:2.5px solid var(--navy)}
 .mtrack .tgt-l{position:absolute;left:450px;top:4px;font:700 15px var(--mono)}
-.headline{position:absolute;left:106px;top:700px;width:980px;height:270px;background:var(--navy);color:var(--bg);padding:30px 40px}
-.hl-row{display:flex;gap:90px;margin-top:22px}
-.headline .num{font-size:96px}
-.headline .cap{font-size:18px}
-.proto{position:absolute;left:1130px;top:700px;width:684px;height:270px;border:2.5px dashed var(--navy);padding:28px 34px}
-.proto .body{margin:16px 0 0;font-size:23px}
+.headline{position:absolute;left:106px;top:690px;width:600px;height:256px;background:var(--navy);color:var(--bg);padding:28px 34px}
+.hl-row{display:flex;gap:30px;margin-top:20px}
+.hl-row>div{flex:1}
+.headline .num{font-size:66px}
+.headline .cap{font-size:16px}
+.worth{position:absolute;left:736px;top:690px;width:520px;height:256px;background:var(--tint);border:2.5px solid var(--navy);padding:28px 32px}
+.worth .num{font-size:72px;margin-top:14px}
+.worth sup,.fnote sup{font:700 .3em/1 var(--mono);vertical-align:1.25em;margin-left:6px;letter-spacing:0}
+.fnote sup{font-size:12px;vertical-align:4px;margin:0 6px 0 0}
+.worth .cap{margin-top:12px}
+.worth .cap.rng{margin-top:4px;font-weight:700}
+.proto{position:absolute;left:1286px;top:690px;width:528px;height:256px;border:2.5px dashed var(--navy);padding:26px 30px}
+.proto .body{margin:14px 0 0;font-size:21px;line-height:1.36}
 .proto b{font-weight:700}
+.fnote{position:absolute;left:106px;top:966px;width:1708px;margin:0;font:400 13.5px/1.5 var(--mono);letter-spacing:.01em}
+.fnote a{text-decoration:underline;text-underline-offset:2px}
 .chip{display:inline-block;margin-top:14px;border:2px solid var(--navy);padding:5px 10px;font:700 14px/1.2 var(--mono);letter-spacing:.06em}
 .chip.grey{border-color:var(--grey);color:var(--grey)}
 .bell{transform-box:fill-box;transform-origin:50% 0;animation:ring 2.6s ease-in-out infinite}
